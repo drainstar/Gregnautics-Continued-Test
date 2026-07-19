@@ -9,7 +9,10 @@
 ServerEvents.recipes(event => {
 	console.info('[Gregnautics] progress: tfg_port tfc.recipes.removes start')
 
-	event.remove({ mod: 'tfc', type: 'tfc:welding' })
+	// Keep TFC's native welding catalogue. TFG Modern removes these recipes only
+	// because its material generator immediately rebuilds them; that generator is
+	// not active in the 1.21 port, so removing them here makes welding progression
+	// (starting with copper double ingots) impossible.
 	event.remove({ id: /tfc:heating\/metal\/.*/ })
 	event.remove({ id: /tfc:heating\/ore\/.*/ })
 

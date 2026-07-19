@@ -1,6 +1,6 @@
 # Modlist
 
-Active mods: **237**
+Active mods: **236**
 
 | Mod | Version | modId | File |
 |---|---|---|---|
@@ -228,7 +228,6 @@ Active mods: **237**
 | TFC Stone Tools | 1.0.2 | `tfc_stone_tools` | `tfc_stone_tools-1.21.1-neoforge-1.0.2.jar` |
 | TFC Support Indicator | 1.0.7+mc1.21.1 | `tfc_support_indicator` | `tfc_support_indicator-1.0.7+mc1.21.1.jar` |
 | TFC Vessel Tooltip | 2.0 | `tfcvesseltooltip` | `TFCVesselTooltip-NeoForge-1.21.1-2.0.jar` |
-| TFC Weld Button | 2.0 | `tfcweldbutton` | `TFCWeldButton-NeoForge-1.21.1-2.0.jar` |
 | tfc_ruins | 1.0.0 | `tfc_ruins` | `tfc_ruins-1.0.0-neoforge-1.21.1.jar` |
 | Timeless & Classics Guns: Zero | 1.1.8-hotfix-r3 | `tacz` | `tacz-neoforge-1.21.1-1.1.8-hotfix-r3.jar` |
 | Tool Belt | 2.2.10 | `toolbelt` | `ToolBelt-1.21.1-2.2.10.jar` |
