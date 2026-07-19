@@ -3,7 +3,6 @@
 	default_quest_shape: ""
 	filename: "ev__extreme_voltage"
 	group: "21D975CEBDE06BA9"
-	icon: "tfg:ev_universal_circuit"
 	id: "6B1AD2350778D945"
 	images: [{
 		alpha: 32
@@ -70,7 +69,6 @@
 			y: 7.5d
 		}
 		{
-			icon: "tfg:tbu_232_rod"
 			id: "2DD8555DDAA44979"
 			linked_quest: "0ABD326DC2551CBD"
 			x: 23.5d
@@ -87,21 +85,14 @@
 	]
 	quests: [
 		{
-			description: [
-				"{quests.extreme_voltage.welcome_to_ev.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.welcome_to_ev.desc.2}"
-			]
 			id: "4EA8888B12D75BF1"
 			shape: "gear"
 			size: 3.0d
-			subtitle: "{quests.extreme_voltage.welcome_to_ev.subtitle}"
 			tasks: [{
 				id: "31E403AF10910BA2"
-				item: "gtceu:ev_machine_hull"
+				item: { count: 1, id: "gtceu:ev_machine_hull" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.welcome_to_ev.title}"
 			x: -3.75d
 			y: 0.0d
 		}
@@ -111,70 +102,39 @@
 				"3FBDC8552F7D8008"
 				"3B18DE7395776B41"
 			]
-			description: [
-				"{quests.extreme_voltage.t2_rocket.desc}"
-			]
 			icon_scale: 2.0d
 			id: "52AB0BDC64293253"
 			shape: "none"
 			size: 2.0d
-			subtitle: "{quests.extreme_voltage.t2_rocket.subtitle}"
 			tasks: [{
 				id: "13C10613129C3692"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "item(tfg:tier_2_double_rocket)"
-					}
-				}
-				title: "{quests.extreme_voltage.t2_rocket.task}"
+				item: { components: { "ftbquests:missing_item": "tfg:tier_2_double_rocket" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.t2_rocket.title}"
 			x: -3.75d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"52AB0BDC64293253"
-			]
-			description: [
-				"{quests.extreme_voltage.mars.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.mars.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.mars.desc.3}"
-			]
+			dependencies: ["52AB0BDC64293253"]
 			id: "2979AFD231E5B37B"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.extreme_voltage.mars.subtitle}"
 			tasks: [{
 				dimension: "stellaris:mars"
 				id: "18D9C6ACD5513680"
-				title: "{quests.extreme_voltage.mars.task}"
 				type: "dimension"
 			}]
-			title: "{quests.extreme_voltage.mars.title}"
 			x: -3.75d
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"2931F887548A4A64"
-			]
-			description: [
-				"{quests.extreme_voltage.tungsten.desc}"
-			]
-			icon: "gtceu:tungsten_dust"
+			dependencies: ["2931F887548A4A64"]
 			id: "5EC5566546591DEE"
-			subtitle: "{quests.extreme_voltage.tungsten.subtitle}"
 			tasks: [{
 				id: "017BC39C681F5335"
-				item: "gtceu:tungsten_dust"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:tungsten_dust" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.tungsten.title}"
 			x: 7.0d
 			y: -4.5d
 		}
@@ -184,50 +144,35 @@
 				"00004BE1D77EA003"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.extreme_voltage.tunsgten_line_step_1.desc}"
-			]
-			icon: "gtceu:tungstic_acid_dust"
 			id: "04682CD04FE0A56E"
 			size: 1.0d
-			subtitle: "{quests.extreme_voltage.tunsgten_line_step_1.subtitle}"
 			tasks: [
 				{
 					id: "3ADAE06AC48E977A"
-					item: "gtceu:ev_chemical_bath"
+					item: { count: 1, id: "gtceu:ev_chemical_bath" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "0F069A188B6585D8"
-					item: "gtceu:tungstic_acid_dust"
+					item: { count: 1, id: "gtceu:tungstic_acid_dust" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.tunsgten_line_step_1.title}"
 			x: -3.75d
 			y: -4.5d
 		}
 		{
-			dependencies: [
-				"4EA8888B12D75BF1"
-			]
+			dependencies: ["4EA8888B12D75BF1"]
 			dependency_requirement: "all_started"
-			description: [
-				"{quests.extreme_voltage.assembler.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.assembler.desc.2}"
-			]
 			id: "601088B7920140B2"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.extreme_voltage.assembler.subtitle}"
 			tasks: [{
 				id: "2B895EE3AD917E30"
-				item: "gtceu:ev_assembler"
+				item: { count: 1, id: "gtceu:ev_assembler" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.assembler.title}"
 			x: -0.75d
 			y: 3.0d
 		}
@@ -237,23 +182,14 @@
 				"6A451F43F3D7A671"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.extreme_voltage.distillation_tower.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.distillation_tower.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.distillation_tower.desc.3}"
-			]
 			id: "3A2E442E4D84C891"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.extreme_voltage.distillation_tower.subtitle}"
 			tasks: [{
 				id: "4F7F66B31C51745B"
-				item: "gtceu:distillation_tower"
+				item: { count: 1, id: "gtceu:distillation_tower" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.distillation_tower.title}"
 			x: -7.0d
 			y: 0.0d
 		}
@@ -264,98 +200,55 @@
 				"461ABF74A9406752"
 				"431063775DFA1519"
 			]
-			description: [
-				"{quests.extreme_voltage.epoxy.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.epoxy.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.epoxy.desc.3}"
-			]
-			icon: "gtceu:epoxy_bucket"
 			id: "55FB2776B724FB63"
-			subtitle: "{quests.extreme_voltage.epoxy.subtitle}"
 			tasks: [
 				{
 					id: "096B6E1EA8DBC186"
-					item: "gtceu:epoxy_bucket"
+					item: { count: 1, id: "gtceu:epoxy_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "33C7361EEFF2E4B5"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.epoxy.title}"
 			x: -7.0d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"3A2E442E4D84C891"
-			]
-			description: [
-				"{quests.extreme_voltage.oil_distillation.desc}"
-			]
-			icon: "gtceu:oil_bucket"
+			dependencies: ["3A2E442E4D84C891"]
 			id: "2DEC7AF917AAE4EC"
 			tasks: [
 				{
 					id: "559166D928E75B8F"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:oil_bucket)item(gtceu:oil_light_bucket)item(gtceu:oil_medium_bucket)item(gtceu:oil_heavy_bucket))"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:oil_bucket)item(gtceu:oil_light_bucket)item(gtceu:oil_medium_bucket)item(gtceu:oil_heavy_bucket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.extreme_voltage.oil_distillation.task}"
 					type: "item"
 				}
 				{
 					id: "2B5D6C28550F3FD9"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.oil_distillation.title}"
 			x: -7.0d
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"3A2E442E4D84C891"
-			]
-			description: [
-				"{quests.extreme_voltage.wood_distillation.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.wood_distillation.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.wood_distillation.desc.3}"
-			]
-			icon: "gtceu:wood_tar_bucket"
+			dependencies: ["3A2E442E4D84C891"]
 			id: "43BBB9074608F9B1"
 			tasks: [
 				{
 					id: "4D90CDAAA91AE033"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:wood_tar_bucket)item(gtceu:wood_vinegar_bucket)item(gtceu:charcoal_byproducts_bucket))"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:wood_tar_bucket)item(gtceu:wood_vinegar_bucket)item(gtceu:charcoal_byproducts_bucket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.extreme_voltage.wood_distillation.task}"
 					type: "item"
 				}
 				{
 					id: "6EB7DA5D867B279C"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.wood_distillation.title}"
 			x: -5.5d
 			y: -2.5d
 		}
@@ -364,37 +257,26 @@
 				"4A16FE99ACCDE374"
 				"5EC5566546591DEE"
 			]
-			description: [
-				"{quests.extreme_voltage.abs.desc}"
-			]
 			id: "24ECDF70031B39C4"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.extreme_voltage.abs.subtitle}"
 			tasks: [{
 				id: "5F816121BE08205B"
-				item: "gtceu:alloy_blast_smelter"
+				item: { count: 1, id: "gtceu:alloy_blast_smelter" }
 				type: "item"
 			}]
 			x: 14.5d
 			y: -1.0d
 		}
 		{
-			dependencies: [
-				"4EA8888B12D75BF1"
-			]
+			dependencies: ["4EA8888B12D75BF1"]
 			dependency_requirement: "all_started"
-			description: [
-				"{quests.extreme_voltage.ev_mixer.desc}"
-			]
 			id: "61D5055F344DDFAD"
-			subtitle: "{quests.extreme_voltage.ev_mixer.subtitle}"
 			tasks: [{
 				id: "7A401E905A41C399"
-				item: "gtceu:ev_mixer"
+				item: { count: 1, id: "gtceu:ev_mixer" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.ev_mixer.title}"
 			x: 3.75d
 			y: 0.0d
 		}
@@ -404,26 +286,20 @@
 				"42C2B749B61B1FBE"
 				"5EC5566546591DEE"
 			]
-			description: [
-				"{quests.extreme_voltage.rtm.desc}"
-			]
-			icon: "gtceu:rtm_alloy_ingot"
 			id: "37B7342CD1B3B76D"
-			subtitle: "{quests.extreme_voltage.rtm.subtitle}"
 			tasks: [
 				{
 					id: "05828FD56A7CC75E"
-					item: "gtceu:rtm_alloy_ingot"
+					item: { count: 1, id: "gtceu:rtm_alloy_ingot" }
 					type: "item"
 				}
 				{
 					id: "416E50101E8FB861"
-					item: "gtceu:rtm_alloy_dust"
+					item: { count: 1, id: "gtceu:rtm_alloy_dust" }
 					optional_task: true
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.rtm.title}"
 			x: 7.0d
 			y: 0.0d
 		}
@@ -434,131 +310,105 @@
 				"6B08799BCFD01D3D"
 				"5CF70AC24D269279"
 			]
-			description: [
-				"{quests.extreme_voltage.rtm_coil.desc}"
-			]
 			id: "7F4E529627AD9148"
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.rtm_coil.subtitle}"
 			tasks: [{
 				id: "00C380A4403239AA"
-				item: "gtceu:rtm_alloy_coil_block"
+				item: { count: 1, id: "gtceu:rtm_alloy_coil_block" }
 				type: "item"
 			}]
 			x: 8.5d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"7F4E529627AD9148"
-			]
-			description: [
-				"{quests.extreme_voltage.gcym_alloys.desc}"
-			]
+			dependencies: ["7F4E529627AD9148"]
 			id: "4A16FE99ACCDE374"
-			subtitle: "{quests.extreme_voltage.gcym_alloys.subtitle}"
 			tasks: [
 				{
 					id: "7DE8B43CE2F0C269"
-					item: "gtceu:tantalum_carbide_dust"
+					item: { count: 1, id: "gtceu:tantalum_carbide_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "6321A83F519D39FC"
-					item: "gtceu:tantalum_carbide_ingot"
+					item: { count: 1, id: "gtceu:tantalum_carbide_ingot" }
 					type: "item"
 				}
 				{
 					id: "7AA38E7C6B5166DA"
-					item: "gtceu:hsla_steel_dust"
+					item: { count: 1, id: "gtceu:hsla_steel_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "42CB3CBDDF800000"
-					item: "gtceu:hsla_steel_ingot"
+					item: { count: 1, id: "gtceu:hsla_steel_ingot" }
 					type: "item"
 				}
 				{
 					id: "0B1637A4D9FC5C44"
-					item: "gtceu:titanium_carbide_dust"
+					item: { count: 1, id: "gtceu:titanium_carbide_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "6B766406CF2EC500"
-					item: "gtceu:titanium_carbide_ingot"
+					item: { count: 1, id: "gtceu:titanium_carbide_ingot" }
 					type: "item"
 				}
 				{
 					id: "25D51956B6A113B7"
-					item: "gtceu:molybdenum_disilicide_dust"
+					item: { count: 1, id: "gtceu:molybdenum_disilicide_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "755EED124BD7DC5C"
-					item: "gtceu:molybdenum_disilicide_ingot"
+					item: { count: 1, id: "gtceu:molybdenum_disilicide_ingot" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.gcym_alloys.title}"
 			x: 8.5d
 			y: -1.0d
 		}
 		{
-			dependencies: [
-				"7B2EE67E37809269"
-			]
-			description: [
-				"{quests.extreme_voltage.ruthenium.desc}"
-			]
-			icon: "gtceu:ruthenium_dust"
+			dependencies: ["7B2EE67E37809269"]
 			id: "42C2B749B61B1FBE"
-			subtitle: "{quests.extreme_voltage.ruthenium.subtitle}"
 			tasks: [
 				{
 					id: "78B9D8F5832AC641"
-					item: "gtceu:inert_metal_mixture_dust"
+					item: { count: 1, id: "gtceu:inert_metal_mixture_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "62533C761BBED7DB"
-					item: "gtceu:ruthenium_tetroxide_dust"
+					item: { count: 1, id: "gtceu:ruthenium_tetroxide_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "302BD7E61BCF4132"
-					item: "gtceu:ruthenium_dust"
+					item: { count: 1, id: "gtceu:ruthenium_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "2089E9E10970EBC9"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.ruthenium.title}"
 			x: 6.0d
 			y: -1.0d
 		}
 		{
-			dependencies: [
-				"24ECDF70031B39C4"
-			]
-			description: [
-				"{quests.extreme_voltage.large_centrifuge.desc}"
-			]
+			dependencies: ["24ECDF70031B39C4"]
 			id: "10F870BCEC5D5C74"
-			subtitle: "{quests.extreme_voltage.large_centrifuge.subtitle}"
 			tasks: [{
 				id: "78C78EA1B0996FF9"
-				item: "gtceu:large_centrifuge"
+				item: { count: 1, id: "gtceu:large_centrifuge" }
 				type: "item"
 			}]
 			x: 17.5d
@@ -569,26 +419,20 @@
 				"5EC5566546591DEE"
 				"61D5055F344DDFAD"
 			]
-			description: [
-				"{quests.extreme_voltage.tungsten_steel.desc}"
-			]
-			icon: "gtceu:tungsten_steel_ingot"
 			id: "0FB5E513356117C1"
-			subtitle: "{quests.extreme_voltage.tungsten_steel.subtitle}"
 			tasks: [
 				{
 					id: "62FC7EB1C86B5DC2"
-					item: "gtceu:tungsten_steel_dust"
+					item: { count: 1, id: "gtceu:tungsten_steel_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "105E1F5A54451E49"
-					item: "gtceu:tungsten_steel_ingot"
+					item: { count: 1, id: "gtceu:tungsten_steel_ingot" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.tungsten_steel.title}"
 			x: 3.75d
 			y: -2.5d
 		}
@@ -598,94 +442,57 @@
 				"4AD96212525517CD"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.nuclear_fuel_factory.desc}"
-			]
 			id: "2AE4C12203E5F15E"
-			subtitle: "{quests.extreme_voltage.nuclear_fuel_factory.subtitle}"
 			tasks: [{
 				id: "6FF1B21AD971D795"
-				type: "checkmark"
 				optional_task: true
+				type: "checkmark"
 			}]
-			title: "{quests.extreme_voltage.nuclear_fuel_factory.title}"
 			x: 7.0d
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"2979AFD231E5B37B"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.space_survival.mineral_rich_wool.desc}"
-			]
+			dependencies: ["2979AFD231E5B37B"]
 			id: "51BEA1053F203050"
-			subtitle: "{quests.space_survival.mineral_rich_wool.subtitle}"
 			tasks: [{
 				id: "03F10750FD9BBAA6"
-				type: "checkmark"
 				optional_task: true
+				type: "checkmark"
 			}]
-			title: "{quests.space_survival.mineral_rich_wool.title}"
 			x: -2.5d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"2979AFD231E5B37B"
-			]
-			description: [
-				"{quests.extreme_voltage.heavy_water.desc}"
-			]
+			dependencies: ["2979AFD231E5B37B"]
 			hide_dependency_lines: true
-			icon: "tfg:heavy_water_bucket"
 			id: "4AD41E9FA7814EA1"
-			subtitle: "{quests.extreme_voltage.heavy_water.subtitle}"
 			tasks: [
 				{
 					id: "642113FC75A34D13"
-					item: "tfg:heavy_water_bucket"
+					item: { count: 1, id: "tfg:heavy_water_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "30DC9ADDA6C91BC2"
-					item: "tfg:heavy_ammoniacal_water_bucket"
+					item: { count: 1, id: "tfg:heavy_ammoniacal_water_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "0F2EEE4752F5EFE0"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.heavy_water.title}"
 			x: 8.5d
 			y: 5.5d
 		}
 		{
-			dependencies: [
-				"2AE4C12203E5F15E"
-			]
-			description: [
-				"{quests.extreme_voltage.thorium_rod.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.thorium_rod.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.thorium_rod.desc.3}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.thorium_rod.desc.4}"
-			]
+			dependencies: ["2AE4C12203E5F15E"]
 			id: "77CB4AE5B3AF5263"
-			subtitle: "{quests.extreme_voltage.thorium_rod.subtitle}"
 			tasks: [{
 				id: "329AD7949DFB8170"
-				item: "tfg:thorium_rod"
+				item: { components: { "ftbquests:missing_item": "tfg:thorium_rod" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 8.5d
@@ -696,26 +503,19 @@
 				"77CB4AE5B3AF5263"
 				"4AD41E9FA7814EA1"
 			]
-			description: [
-				"{quests.extreme_voltage.radioactive_waste.desc}"
-			]
-			icon: "gtceu:radioactive_waste_bucket"
 			id: "50B67962A82DA2FC"
-			subtitle: "{quests.extreme_voltage.radioactive_waste.subtitle}"
 			tasks: [
 				{
 					id: "76014F4ABD6663C6"
-					item: "gtceu:radioactive_waste_bucket"
+					item: { count: 1, id: "gtceu:radioactive_waste_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "075CB8D209339D00"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.radioactive_waste.title}"
 			x: 11.5d
 			y: 7.0d
 		}
@@ -724,47 +524,30 @@
 				"50B67962A82DA2FC"
 				"2C000B45C23752D0"
 			]
-			description: [
-				"{quests.extreme_voltage.uranium_rod.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.uranium_rod.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.uranium_rod.desc.3}"
-			]
 			id: "232977FC8CFF1872"
-			subtitle: "{quests.extreme_voltage.uranium_rod.subtitle}"
 			tasks: [{
 				id: "06E34E18011C37E9"
-				item: "tfg:uranium_rod"
+				item: { components: { "ftbquests:missing_item": "tfg:uranium_rod" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 13.0d
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"2814C6FA71B07C95"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.uranium_line.desc}"
-			]
+			dependencies: ["2814C6FA71B07C95"]
 			id: "2C000B45C23752D0"
-			subtitle: "{quests.extreme_voltage.uranium_line.subtitle}"
 			tasks: [
 				{
 					id: "41486DFD29ACB6B9"
-					item: "gtceu:uranium_235_ingot"
+					item: { count: 1, id: "gtceu:uranium_235_ingot" }
 					type: "item"
 				}
 				{
 					id: "1B43B52E32A138D6"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.uranium_line.title}"
 			x: 13.0d
 			y: 9.0d
 		}
@@ -773,53 +556,37 @@
 				"00004BE1D77EA003"
 				"4EA8888B12D75BF1"
 			]
-			description: [
-				"{quests.extreme_voltage.uraninite_dust.desc}"
-			]
 			hide_dependency_lines: true
-			icon: "gtceu:uraninite_dust"
 			id: "2814C6FA71B07C95"
-			subtitle: "{quests.extreme_voltage.uraninite_dust.subtitle}"
 			tasks: [{
 				id: "6D2BD2FF428AB332"
-				item: "gtceu:uraninite_dust"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:uraninite_dust" }
 				type: "item"
 			}]
 			x: 11.5d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"232977FC8CFF1872"
-			]
-			description: [
-				"{quests.extreme_voltage.uranium_waste.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.uranium_waste.desc.2}"
-			]
-			icon: "gtceu:radioactive_steam_bucket"
+			dependencies: ["232977FC8CFF1872"]
 			id: "618D55F4BF91731F"
-			subtitle: "{quests.extreme_voltage.uranium_waste.subtitle}"
 			tasks: [
 				{
 					id: "41CE82E5D9E37D4C"
-					item: "gtceu:radioactive_steam_bucket"
+					item: { count: 1, id: "gtceu:radioactive_steam_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "4E5BA6A7A28F1A08"
-					item: "gtceu:uranium_waste_bucket"
+					item: { count: 1, id: "gtceu:uranium_waste_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "3388B693BB7E1B01"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.uranium_waste.title}"
 			x: 14.5d
 			y: 7.0d
 		}
@@ -829,87 +596,65 @@
 				"075434DAB3D9F0EA"
 				"5FA09DA68D309548"
 			]
-			description: [
-				"{quests.extreme_voltage.heat_exchanger.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.heat_exchanger.desc.2}"
-			]
 			id: "75725B3F6603F1D0"
 			rewards: [{
 				id: "79711B337329A3E4"
-				item: "gtceu:machine_controller_cover"
+				item: {
+					count: 1
+					id: "gtceu:machine_controller_cover"
+				}
 				type: "item"
 			}]
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.heat_exchanger.subtitle}"
 			tasks: [{
 				id: "67CB661D4F20EC3A"
-				item: "tfg:heat_exchanger"
+				item: { components: { "ftbquests:missing_item": "tfg:heat_exchanger" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.heat_exchanger.title}"
 			x: 14.5d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"4EA8888B12D75BF1"
-			]
-			description: [
-				"{quests.extreme_voltage.ammonium_formate.desc}"
-			]
+			dependencies: ["4EA8888B12D75BF1"]
 			hide_dependency_lines: true
-			icon: "gtceu:ammonium_formate_bucket"
 			id: "075434DAB3D9F0EA"
-			subtitle: "{quests.extreme_voltage.ammonium_formate.subtitle}"
 			tasks: [
 				{
 					id: "4108AB7C224A7BCD"
-					item: "gtceu:formic_acid_bucket"
+					item: { count: 1, id: "gtceu:formic_acid_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "5B5D00D9BFC55DE3"
-					item: "gtceu:ammonium_formate_bucket"
+					item: { count: 1, id: "gtceu:ammonium_formate_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "067ABC4F578074C6"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.ammonium_formate.title}"
 			x: 13.0d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"75725B3F6603F1D0"
-			]
-			description: [
-				"{quests.extreme_voltage.formamide.desc}"
-			]
-			icon: "gtceu:formamide_bucket"
+			dependencies: ["75725B3F6603F1D0"]
 			id: "30F9EE88C77561A6"
-			subtitle: "{quests.extreme_voltage.formamide.subtitle}"
 			tasks: [
 				{
 					id: "30F94AA84807C0F7"
-					item: "gtceu:formamide_bucket"
+					item: { count: 1, id: "gtceu:formamide_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "57765F70472FF611"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.formamide.title}"
 			x: 16.0d
 			y: 4.5d
 		}
@@ -919,14 +664,7 @@
 				"30F9EE88C77561A6"
 				"3AFFD029CCE3DFC7"
 			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.nuclear_residue_dust.desc}"
-			]
-			icon: "tfg:nuclear_residue_dust"
 			id: "2B666F65B5F196E6"
-			subtitle: "{quests.extreme_voltage.nuclear_residue_dust.subtitle}"
 			tasks: [
 				{
 					id: "288D912790C6CCCD"
@@ -935,17 +673,16 @@
 				}
 				{
 					id: "52E98081FDB1308C"
-					item: "tfg:nuclear_residue_dust"
+					item: { count: 1, id: "tfg:nuclear_residue_dust" }
 					type: "item"
 				}
 				{
 					id: "05DF7549B91CD1A3"
-					item: "gtceu:radon_bucket"
+					item: { count: 1, id: "gtceu:radon_bucket" }
 					optional_task: true
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.nuclear_residue_dust.title}"
 			x: 17.5d
 			y: 4.5d
 		}
@@ -954,88 +691,59 @@
 				"05FED2FF1BEA05F1"
 				"10F870BCEC5D5C74"
 			]
-			description: [
-				"{quests.extreme_voltage.martian_sludge.desc}"
-			]
-			icon: "gtceu:martian_sludge_bucket"
 			id: "3AFFD029CCE3DFC7"
-			subtitle: "{quests.extreme_voltage.martian_sludge.subtitle}"
 			tasks: [
 				{
 					id: "3E029ED6CD5DAD17"
-					item: "gtceu:martian_sludge_bucket"
+					item: { count: 1, id: "gtceu:martian_sludge_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "39166179CC02E361"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.martian_sludge.title}"
 			x: 17.5d
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"2979AFD231E5B37B"
-			]
-			description: [
-				"{quests.extreme_voltage.hexafluorosilic_acid.desc}"
-			]
+			dependencies: ["2979AFD231E5B37B"]
 			hide_dependency_lines: true
-			icon: "gtceu:dirty_hexafluorosilicic_acid_bucket"
 			id: "05FED2FF1BEA05F1"
-			subtitle: "{quests.extreme_voltage.hexafluorosilic_acid.subtitle}"
 			tasks: [
 				{
 					id: "08DF3D70D9FFD655"
-					item: "gtceu:dirty_hexafluorosilicic_acid_bucket"
+					item: { count: 1, id: "gtceu:dirty_hexafluorosilicic_acid_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "1963DB3E483659FD"
-					item: "gtceu:ochrum_dust"
+					item: { count: 1, id: "gtceu:ochrum_dust" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.hexafluorosilic_acid.title}"
 			x: 16.0d
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"2B666F65B5F196E6"
-			]
-			description: [
-				"{quests.extreme_voltage.oxidized_nuclear_residue_dust.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.oxidized_nuclear_residue_dust.desc.2}"
-			]
+			dependencies: ["2B666F65B5F196E6"]
 			id: "5523F60CE095BD0A"
-			subtitle: "{quests.extreme_voltage.oxidized_nuclear_residue_dust.subtitle}"
 			tasks: [{
 				id: "2504712660F728D0"
-				item: "tfg:oxidized_nuclear_residue_dust"
+				item: { count: 1, id: "tfg:oxidized_nuclear_residue_dust" }
 				type: "item"
 			}]
 			x: 19.0d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"5523F60CE095BD0A"
-			]
-			description: [
-				"{quests.extreme_voltage.refined_nuclear_dust.desc}"
-			]
+			dependencies: ["5523F60CE095BD0A"]
 			id: "2AF2F789E1D55B65"
-			subtitle: "{quests.extreme_voltage.refined_nuclear_dust.subtitle}"
 			tasks: [{
 				id: "667E6EE8193E0159"
-				item: "tfg:refined_nuclear_residue_dust"
+				item: { count: 1, id: "tfg:refined_nuclear_residue_dust" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -1046,97 +754,66 @@
 				"41D968B30C11934C"
 				"08195E9FA1396936"
 			]
-			description: [
-				"{quests.extreme_voltage.plutonium_rod.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.plutonium_rod.desc.2}"
-			]
 			id: "4C0E5C517F0137B9"
-			subtitle: "{quests.extreme_voltage.plutonium_rod.subtitle}"
 			tasks: [{
 				id: "4E08F09A3EE18E0E"
-				item: "tfg:plutonium_rod"
+				item: { components: { "ftbquests:missing_item": "tfg:plutonium_rod" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 19.0d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"5523F60CE095BD0A"
-			]
-			description: [
-				"{quests.extreme_voltage.radioactive_concoction.desc}"
-			]
-			icon: "gtceu:residual_radioactive_concoction_bucket"
+			dependencies: ["5523F60CE095BD0A"]
 			id: "617CF3335584DC8D"
-			subtitle: "{quests.extreme_voltage.radioactive_concoction.subtitle}"
 			tasks: [
 				{
 					id: "0073B020D5EEF563"
-					item: "gtceu:residual_radioactive_concoction_bucket"
+					item: { count: 1, id: "gtceu:residual_radioactive_concoction_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "32926B204A8C681C"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.radioactive_concoction.title}"
 			x: 20.5d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"4C0E5C517F0137B9"
-			]
-			description: [
-				"{quests.extreme_voltage.tritiated_water.desc}"
-			]
-			icon: "gtceu:tritiated_water_bucket"
+			dependencies: ["4C0E5C517F0137B9"]
 			id: "3E0ABDFCC0FC6928"
-			subtitle: "{quests.extreme_voltage.tritiated_water.subtitle}"
 			tasks: [
 				{
 					id: "3BB1444707ED8155"
-					item: "gtceu:tritiated_water_bucket"
+					item: { count: 1, id: "gtceu:tritiated_water_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "5BB533665A83780A"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.tritiated_water.title}"
 			x: 19.0d
 			y: 10.5d
 		}
 		{
-			dependencies: [
-				"3E0ABDFCC0FC6928"
-			]
-			description: [
-				"{quests.extreme_voltage.nano_cpu_wafer.desc}"
-			]
+			dependencies: ["3E0ABDFCC0FC6928"]
 			id: "61E3352A78B3EAA1"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.extreme_voltage.nano_cpu_wafer.subtitle}"
 			tasks: [
 				{
-					icon: "gtceu:nano_cpu_wafer"
 					id: "7609BB0EF4101C43"
-					item: "gtceu:nano_cpu_wafer"
+					item: { count: 1, id: "gtceu:nano_cpu_wafer" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "23495A771BF46291"
-					item: "gtceu:nano_cpu_chip"
+					item: { count: 1, id: "gtceu:nano_cpu_chip" }
 					type: "item"
 				}
 			]
@@ -1148,40 +825,27 @@
 				"61E3352A78B3EAA1"
 				"6A451F43F3D7A671"
 			]
-			description: [
-				"{quests.extreme_voltage.first_iv_circuit.desc}"
-			]
-			icon: "gtceu:micro_processor_mainframe"
 			id: "7AC97F7850E31D95"
 			shape: "gear"
 			size: 3.0d
-			subtitle: "{quests.extreme_voltage.first_iv_circuit.subtitle}"
 			tasks: [{
 				id: "17C6DCD66F08D42B"
-				item: "gtceu:micro_processor_mainframe"
+				item: { count: 1, id: "gtceu:micro_processor_mainframe" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.first_iv_circuit.title}"
 			x: 1.5d
 			y: 10.5d
 		}
 		{
-			dependencies: [
-				"7AC97F7850E31D95"
-			]
-			description: [
-				"{quests.extreme_voltage.ev_circuit_assembler.desc}"
-			]
+			dependencies: ["7AC97F7850E31D95"]
 			id: "4AF566E0800A8D24"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{quests.extreme_voltage.ev_circuit_assembler.subtitle}"
 			tasks: [{
 				id: "2CAD16C6AC69A976"
-				item: "gtceu:ev_circuit_assembler"
+				item: { count: 1, id: "gtceu:ev_circuit_assembler" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.ev_circuit_assembler.title}"
 			x: -3.75d
 			y: 10.5d
 		}
@@ -1190,31 +854,21 @@
 				"4AF566E0800A8D24"
 				"7C42505EE33E8DDB"
 			]
-			description: [
-				"{quests.extreme_voltage.nano_hv_circuit.desc}"
-			]
 			id: "7E7F18A8422A6A28"
-			subtitle: "{quests.extreme_voltage.nano_hv_circuit.subtitle}"
 			tasks: [{
 				id: "456F56432E321D0A"
-				item: "gtceu:nano_processor"
+				item: { count: 1, id: "gtceu:nano_processor" }
 				type: "item"
 			}]
 			x: -7.0d
 			y: 10.5d
 		}
 		{
-			dependencies: [
-				"7E7F18A8422A6A28"
-			]
-			description: [
-				"{quests.extreme_voltage.nano_ev.desc}"
-			]
+			dependencies: ["7E7F18A8422A6A28"]
 			id: "5D254C351CC8FA1B"
-			subtitle: "{quests.extreme_voltage.nano_ev.subtitle}"
 			tasks: [{
 				id: "2ACF2C33596925C0"
-				item: "gtceu:nano_processor_assembly"
+				item: { count: 1, id: "gtceu:nano_processor_assembly" }
 				type: "item"
 			}]
 			x: -7.0d
@@ -1225,33 +879,23 @@
 				"1B3106D6C2A68F52"
 				"5D254C351CC8FA1B"
 			]
-			description: [
-				"{quests.extreme_voltage.nano_iv.desc}"
-			]
 			id: "3E2FE834084D2946"
-			subtitle: "{quests.extreme_voltage.nano_iv.subtitle}"
 			tasks: [{
 				id: "7E4F5BEAE4438C33"
-				item: "gtceu:nano_processor_computer"
+				item: { count: 1, id: "gtceu:nano_processor_computer" }
 				type: "item"
 			}]
 			x: -7.0d
 			y: 12.5d
 		}
 		{
-			dependencies: [
-				"3E2FE834084D2946"
-			]
-			description: [
-				"{quests.extreme_voltage.nano_luv.desc}"
-			]
+			dependencies: ["3E2FE834084D2946"]
 			id: "25A863E014BB1AF5"
 			shape: "gear"
 			size: 3.0d
-			subtitle: "{quests.extreme_voltage.nano_luv.subtitle}"
 			tasks: [{
 				id: "7A034C1B600D5E55"
-				item: "gtceu:nano_processor_mainframe"
+				item: { count: 1, id: "gtceu:nano_processor_mainframe" }
 				type: "item"
 			}]
 			x: -9.5d
@@ -1262,54 +906,39 @@
 				"0CA5B715B76E4A5B"
 				"24ECDF70031B39C4"
 			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.ostrum_harvester.desc}"
-			]
 			id: "236F53188110F6D5"
-			subtitle: "{quests.extreme_voltage.ostrum_harvester.subtitle}"
 			tasks: [
 				{
 					id: "372E90F40635AECA"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 				{
 					id: "47493C12FB17E5CE"
-					item: "gtceu:ostrum_dust"
+					item: { count: 1, id: "gtceu:ostrum_dust" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.ostrum_harvester.title}"
 			x: 14.5d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"017019EB38F7A18C"
-			]
-			icon: "gtceu:nor_memory_wafer"
+			dependencies: ["017019EB38F7A18C"]
 			id: "1B3106D6C2A68F52"
 			tasks: [
 				{
 					id: "69EEB795313A4296"
-					item: "gtceu:nor_memory_wafer"
+					item: { count: 1, id: "gtceu:nor_memory_wafer" }
 					type: "item"
 				}
 				{
 					id: "4CEAE21097C54B83"
-					item: "gtceu:nor_memory_chip"
+					item: { count: 1, id: "gtceu:nor_memory_chip" }
 					type: "item"
 				}
 				{
 					id: "5491A1B9F04491EE"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "item_tag(c:lenses/pink)"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "item_tag(c:lenses/pink)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
@@ -1317,124 +946,88 @@
 			y: 12.5d
 		}
 		{
-			dependencies: [
-				"55FB2776B724FB63"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.aes_insulation.desc}"
-			]
+			dependencies: ["55FB2776B724FB63"]
 			id: "3B18DE7395776B41"
-			subtitle: "{quests.extreme_voltage.aes_insulation.subtitle}"
 			tasks: [
 				{
 					id: "19B30F6B7DE936AC"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 				{
 					id: "40885B623180A745"
-					item: "tfg:aes_mix_dust"
+					item: { count: 1, id: "tfg:aes_mix_dust" }
 					optional_task: true
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.aes_insulation.title}"
 			x: -5.5d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"0FB5E513356117C1"
-			]
-			description: [
-				"{quests.extreme_voltage.iv_hull.desc}"
-			]
+			dependencies: ["0FB5E513356117C1"]
 			id: "3EC8D58DB73CEFE5"
 			shape: "gear"
 			size: 3.0d
-			subtitle: "{quests.extreme_voltage.iv_hull.subtitle}"
 			tasks: [{
 				id: "22D878222531F717"
-				item: "gtceu:iv_machine_hull"
+				item: { count: 1, id: "gtceu:iv_machine_hull" }
 				type: "item"
 			}]
 			x: 1.5d
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"2B666F65B5F196E6"
-			]
-			description: [
-				"{quests.extreme_voltage.ev_superconductor.desc}"
-			]
-			icon: "gtceu:uranium_triplatinum_single_wire"
+			dependencies: ["2B666F65B5F196E6"]
 			id: "2BE373381980C85F"
 			shape: "heart"
-			subtitle: "{quests.extreme_voltage.ev_superconductor.subtitle}"
 			tasks: [
 				{
 					id: "62E7978CA0CF18F2"
-					item: "gtceu:uranium_triplatinum_dust"
+					item: { count: 1, id: "gtceu:uranium_triplatinum_dust" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "644B85AB83960C75"
-					item: "gtceu:uranium_triplatinum_ingot"
+					item: { count: 1, id: "gtceu:uranium_triplatinum_ingot" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "3E235768F0339D9B"
-					item: "gtceu:uranium_triplatinum_single_wire"
+					item: { count: 1, id: "gtceu:uranium_triplatinum_single_wire" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.ev_superconductor.title}"
 			x: 17.5d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"017019EB38F7A18C"
-			]
-			description: [
-				"{quests.extreme_voltage.mpic_chip.desc}"
-			]
-			icon: "gtceu:mpic_wafer"
+			dependencies: ["017019EB38F7A18C"]
 			id: "2B071C17BB164389"
 			tasks: [
 				{
 					id: "11674DA6586D3428"
-					item: "gtceu:grossular_lens"
+					item: { count: 1, id: "gtceu:grossular_lens" }
 					type: "item"
 				}
 				{
 					id: "5B4F2DA213E9B5B3"
-					item: "gtceu:mpic_wafer"
+					item: { count: 1, id: "gtceu:mpic_wafer" }
 					type: "item"
 				}
 				{
 					id: "4A507C54990F7703"
-					item: "gtceu:mpic_chip"
+					item: { count: 1, id: "gtceu:mpic_chip" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.mpic_chip.title}"
 			x: -0.75d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"2DEC7AF917AAE4EC"
-			]
-			description: [
-				"{quests.extreme_voltage.gasoline.desc}"
-			]
-			icon: "gtceu:gasoline_bucket"
+			dependencies: ["2DEC7AF917AAE4EC"]
 			id: "397546E863E9835E"
 			optional: true
 			shape: "octagon"
@@ -1442,17 +1035,15 @@
 			tasks: [
 				{
 					id: "3F040C1D8A8D6676"
-					item: "gtceu:gasoline_bucket"
+					item: { count: 1, id: "gtceu:gasoline_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "4BE81C925AD3FB91"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.gasoline.title}"
 			x: -7.0d
 			y: -4.5d
 		}
@@ -1461,20 +1052,16 @@
 				"2B071C17BB164389"
 				"601088B7920140B2"
 			]
-			description: [
-				"{quests.extreme_voltage.pss.desc}"
-			]
 			id: "60433993B715029A"
-			subtitle: "{quests.extreme_voltage.pss.subtitle}"
 			tasks: [
 				{
 					id: "3B6C19FB311BEE66"
-					item: "gtceu:power_substation"
+					item: { count: 1, id: "gtceu:power_substation" }
 					type: "item"
 				}
 				{
 					id: "755FA550B58EFD6B"
-					item: "gtceu:ev_lapotronic_battery"
+					item: { count: 1, id: "gtceu:ev_lapotronic_battery" }
 					optional_task: true
 					type: "item"
 				}
@@ -1487,14 +1074,10 @@
 				"2B071C17BB164389"
 				"601088B7920140B2"
 			]
-			description: [
-				"{quests.extreme_voltage.ev_energy_hatch.desc}"
-			]
-			icon: "gtceu:ev_energy_input_hatch"
 			id: "56597D7DB5891D31"
 			tasks: [{
 				id: "69B20707C9D11184"
-				item: "gtceu:ev_energy_input_hatch"
+				item: { count: 1, id: "gtceu:ev_energy_input_hatch" }
 				type: "item"
 			}]
 			x: -2.0d
@@ -1505,101 +1088,74 @@
 				"2B071C17BB164389"
 				"601088B7920140B2"
 			]
-			description: [
-				"{quests.extreme_voltage.ev_dynamo_hatch.desc}"
-			]
 			id: "5CF58F7CBE255585"
 			tasks: [{
 				id: "3620390F07BE14FE"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(gtceu:ev_energy_output_hatch)item(gtceu:ev_energy_output_hatch_4a)item(gtceu:ev_energy_output_hatch_16a))"
-					}
-				}
-				title: "{quests.extreme_voltage.ev_dynamo_hatch.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:ev_energy_output_hatch)item(gtceu:ev_energy_output_hatch_4a)item(gtceu:ev_energy_output_hatch_16a))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.ev_dynamo_hatch.title}"
 			x: 0.5d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"4EA8888B12D75BF1"
-			]
-			description: [
-				"{quests.extreme_voltage.ev_components.desc}"
-			]
-			icon: "gtceu:ev_electric_motor"
+			dependencies: ["4EA8888B12D75BF1"]
 			id: "3DE2AF7FC388F29C"
 			size: 1.0d
-			subtitle: "{quests.extreme_voltage.ev_components.subtitle}"
 			tasks: [
 				{
 					id: "47CBA539F745DDE6"
-					item: "gtceu:ev_electric_motor"
+					item: { count: 1, id: "gtceu:ev_electric_motor" }
 					type: "item"
 				}
 				{
 					id: "3D17AA76C54DF5FB"
-					item: "gtceu:ev_electric_piston"
+					item: { count: 1, id: "gtceu:ev_electric_piston" }
 					type: "item"
 				}
 				{
 					id: "07E3F4D3E3AAAD59"
-					item: "gtceu:ev_electric_pump"
+					item: { count: 1, id: "gtceu:ev_electric_pump" }
 					type: "item"
 				}
 				{
 					id: "4B880EC4B97883A3"
-					item: "gtceu:ev_conveyor_module"
+					item: { count: 1, id: "gtceu:ev_conveyor_module" }
 					type: "item"
 				}
 				{
 					id: "2439C466CE78897B"
-					item: "gtceu:ev_robot_arm"
+					item: { count: 1, id: "gtceu:ev_robot_arm" }
 					type: "item"
 				}
 				{
 					id: "22F769351BA205F1"
-					item: "gtceu:ev_emitter"
+					item: { count: 1, id: "gtceu:ev_emitter" }
 					type: "item"
 				}
 				{
 					id: "1377CE6C5A2F9AB0"
-					item: "gtceu:ev_sensor"
+					item: { count: 1, id: "gtceu:ev_sensor" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.ev_components.title}"
 			x: -5.5d
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"3A2E442E4D84C891"
-			]
-			description: [
-				"{quests.extreme_voltage.liquid_mars_air.desc}"
-			]
-			icon: "tfg:liquid_mars_air_bucket"
+			dependencies: ["3A2E442E4D84C891"]
 			id: "3A46387D683ADC58"
-			subtitle: "{quests.extreme_voltage.liquid_mars_air.subtitle}"
 			tasks: [
 				{
 					id: "60D5C9CC89134D1E"
-					item: "tfg:liquid_mars_air_bucket"
+					item: { count: 1, id: "tfg:liquid_mars_air_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7679D78CE272C509"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.liquid_mars_air.title}"
 			x: -9.5d
 			y: 1.0d
 		}
@@ -1609,125 +1165,82 @@
 				"4AD41E9FA7814EA1"
 				"1655573AE1C8484B"
 			]
-			description: [
-				"{quests.extreme_voltage.high_pressure_steam.desc}"
-			]
-			icon: "gtceu:dense_steam_bucket"
 			id: "154D41D2DB9AB896"
-			subtitle: "{quests.extreme_voltage.high_pressure_steam.subtitle}"
 			tasks: [
 				{
 					id: "47A0C3A8A890BFAA"
-					item: "gtceu:dense_steam_bucket"
+					item: { count: 1, id: "gtceu:dense_steam_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "27609322DB4BC5BD"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.high_pressure_steam.title}"
 			x: 10.0d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"70ABD1E3FC1CA672"
-			]
-			description: [
-				"{quests.extreme_voltage.me_part.desc}"
-			]
+			dependencies: ["70ABD1E3FC1CA672"]
 			id: "67682BC7044FD5F1"
 			shape: "heart"
-			subtitle: "{quests.extreme_voltage.me_part.subtitle}"
 			tasks: [{
 				id: "54A324E2C942D472"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(gtceu:me_input_bus)item(gtceu:me_output_bus)item(gtceu:me_input_hatch)item(gtceu:me_output_hatch))"
-					}
-				}
-				title: "{quests.extreme_voltage.me_part.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:me_input_bus)item(gtceu:me_output_bus)item(gtceu:me_input_hatch)item(gtceu:me_output_hatch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.me_part.title}"
 			x: 2.5d
 			y: 1.0d
 		}
 		{
-			dependencies: [
-				"70ABD1E3FC1CA672"
-			]
-			description: [
-				"{quests.ae2.wireless_access.desc}"
-			]
-			icon: "ae2:wireless_access_point"
+			dependencies: ["70ABD1E3FC1CA672"]
 			id: "24158DEE63DAEB41"
-			subtitle: "{quests.ae2.wireless_access.subtitle}"
 			tasks: [
 				{
 					id: "60B0BDB220A5E71B"
-					item: "ae2:wireless_access_point"
+					item: { count: 1, id: "ae2:wireless_access_point" }
 					type: "item"
 				}
 				{
 					id: "453F7A947950C16A"
-					item: "ae2:wireless_booster"
+					item: { count: 1, id: "ae2:wireless_booster" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "112A817D41F79E78"
-					item: "ae2:wireless_crafting_terminal"
+					item: { count: 1, id: "ae2:wireless_crafting_terminal" }
 					optional_task: true
 					type: "item"
 				}
 			]
-			title: "{quests.ae2.wireless_access.title}"
 			x: 3.5d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"601088B7920140B2"
-			]
-			description: [
-				"{quests.extreme_voltage.new_qol.desc}"
-			]
-			icon: "gtceu:ev_sensor"
+			dependencies: ["601088B7920140B2"]
 			id: "70ABD1E3FC1CA672"
 			shape: "circle"
 			tasks: [{
 				id: "73ABA113A9069875"
-				title: "{quests.extreme_voltage.new_qol.title}"
 				type: "checkmark"
 			}]
-			title: "{quests.extreme_voltage.new_qol.title}"
 			x: 1.5d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"55FB2776B724FB63"
-			]
-			description: [
-				"{quests.extreme_voltage.epoxy_board.desc}"
-			]
-			icon: "gtceu:epoxy_printed_circuit_board"
+			dependencies: ["55FB2776B724FB63"]
 			id: "7C42505EE33E8DDB"
-			subtitle: "{quests.extreme_voltage.epoxy_board.subtitle}"
 			tasks: [
 				{
 					id: "2369ADF52953E564"
-					item: "gtceu:epoxy_circuit_board"
+					item: { count: 1, id: "gtceu:epoxy_circuit_board" }
 					type: "item"
 				}
 				{
 					id: "26E42A951B781794"
-					item: "gtceu:epoxy_printed_circuit_board"
+					item: { count: 1, id: "gtceu:epoxy_printed_circuit_board" }
 					type: "item"
 				}
 			]
@@ -1735,16 +1248,8 @@
 			y: 8.0d
 		}
 		{
-			dependencies: [
-				"2AF2F789E1D55B65"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.plutonium.desc}"
-			]
+			dependencies: ["2AF2F789E1D55B65"]
 			id: "41D968B30C11934C"
-			subtitle: "{quests.extreme_voltage.plutonium.subtitle}"
 			tasks: [
 				{
 					id: "12A08FBEBF9C39FD"
@@ -1753,59 +1258,41 @@
 				}
 				{
 					id: "00DADE2C3F126E7B"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.plutonium.title}"
 			x: 19.0d
 			y: 7.5d
 		}
 		{
-			dependencies: [
-				"26AA29016BA23396"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.ostrum_linear.desc}"
-			]
+			dependencies: ["26AA29016BA23396"]
 			id: "691A36800DC755C1"
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.ostrum_linear.subtitle}"
 			tasks: [{
 				id: "130FE3E2CE8735F8"
-				type: "checkmark"
 				optional_task: true
+				type: "checkmark"
 			}]
 			x: 22.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"691A36800DC755C1"
-			]
-			description: [
-				"{quests.extreme_voltage.ostrum_vapor.desc}"
-			]
-			icon: "gtceu:ostrum_vapor_bucket"
+			dependencies: ["691A36800DC755C1"]
 			id: "58264E007C2D7CC6"
-			subtitle: "{quests.extreme_voltage.ostrum_vapor.subtitle}"
 			tasks: [
 				{
 					id: "5399332E050D8560"
-					item: "gtceu:ostrum_vapor_bucket"
+					item: { count: 1, id: "gtceu:ostrum_vapor_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "27311B3DC8E05EA7"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.ostrum_vapor.title}"
 			x: 20.5d
 			y: 6.0d
 		}
@@ -1815,216 +1302,154 @@
 				"3E0ABDFCC0FC6928"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.extreme_voltage.light_ostrum_vapor.desc}"
-			]
-			icon: "gtceu:lightweight_ostrum_vapor_bucket"
 			id: "4F647D6A4949EDF7"
-			subtitle: "{quests.extreme_voltage.light_ostrum_vapor.subtitle}"
 			tasks: [
 				{
 					id: "3529CF130C73746E"
-					item: "gtceu:lightweight_ostrum_vapor_bucket"
+					item: { count: 1, id: "gtceu:lightweight_ostrum_vapor_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "4306FF9EA5A5105C"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.light_ostrum_vapor.title}"
 			x: 22.0d
 			y: 7.5d
 		}
 		{
-			dependencies: [
-				"691A36800DC755C1"
-			]
-			description: [
-				"{quests.extreme_voltage.dense_ostrum_vapor.desc}"
-			]
-			icon: "gtceu:dense_ostrum_vapor_bucket"
+			dependencies: ["691A36800DC755C1"]
 			id: "4C29DDE89AE8D6EE"
-			subtitle: "{quests.extreme_voltage.dense_ostrum_vapor.subtitle}"
 			tasks: [
 				{
 					id: "24641F2651FFBE44"
-					item: "gtceu:dense_ostrum_vapor_bucket"
+					item: { count: 1, id: "gtceu:dense_ostrum_vapor_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7D5E76A5B818616C"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.dense_ostrum_vapor.title}"
 			x: 23.5d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"4F647D6A4949EDF7"
-			]
-			description: [
-				"{quests.extreme_voltage.mars_infinites.desc}"
-			]
+			dependencies: ["4F647D6A4949EDF7"]
 			id: "6ABD72F1C1971EE3"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.extreme_voltage.mars_infinites.subtitle}"
 			tasks: [
 				{
 					id: "500E6AD918D6F37A"
-					item: "gtceu:thorium_dust"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:thorium_dust" }
 					type: "item"
 				}
 				{
 					id: "3F961A11EFDFA246"
-					item: "gtceu:pitchblende_dust"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:pitchblende_dust" }
 					type: "item"
 				}
 				{
 					id: "02A251EBEF64897C"
-					item: "gtceu:aluminium_dust"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:aluminium_dust" }
 					type: "item"
 				}
 				{
 					id: "1CDA9E72C0CF6707"
-					item: "gtceu:silver_dust"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:silver_dust" }
 					type: "item"
 				}
 				{
 					id: "1F2D23F66866AFB4"
-					item: "gtceu:lead_dust"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:lead_dust" }
 					type: "item"
 				}
 				{
 					id: "4D619272F96C7EF6"
-					item: "gtceu:tricalcium_phosphate_dust"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:tricalcium_phosphate_dust" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.mars_infinites.title}"
 			x: 22.0d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"3A2E442E4D84C891"
-			]
-			description: [
-				"{quests.extreme_voltage.cracker.desc}"
-			]
+			dependencies: ["3A2E442E4D84C891"]
 			id: "36B9B5024356C53C"
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.cracker.subtitle}"
 			tasks: [{
 				id: "1855F64AC0C66B7D"
-				item: "gtceu:cracker"
+				item: { count: 1, id: "gtceu:cracker" }
 				type: "item"
 			}]
 			x: -8.5d
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"3A2E442E4D84C891"
-			]
-			description: [
-				"{quests.extreme_voltage.liquid_air.desc}"
-			]
-			icon: "gtceu:liquid_air_bucket"
+			dependencies: ["3A2E442E4D84C891"]
 			id: "7EAA2149BD77A5E6"
-			subtitle: "{quests.extreme_voltage.liquid_air.subtitle}"
 			tasks: [
 				{
 					id: "4B69CAB4467BBE1E"
-					item: "gtceu:liquid_air_bucket"
+					item: { count: 1, id: "gtceu:liquid_air_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "001FF194BBEB98F1"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.liquid_air.title}"
 			x: -9.5d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"7AC97F7850E31D95"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"Only used for perfectly looping hydrogen in the tungsten line now"
-			]
+			dependencies: ["7AC97F7850E31D95"]
 			id: "73754BA22D90089E"
 			tasks: [{
 				id: "3CF029D7257DFE0C"
-				type: "checkmark"
 				optional_task: true
+				type: "checkmark"
 			}]
 			x: 1.5d
 			y: 12.5d
 		}
 		{
-			dependencies: [
-				"4EA8888B12D75BF1"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.nuclear_turbine.desc}"
-			]
+			dependencies: ["4EA8888B12D75BF1"]
 			hide_dependency_lines: true
 			id: "1655573AE1C8484B"
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.nuclear_turbine.subtitle}"
 			tasks: [
 				{
 					id: "464798A8B69DC8B3"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 				{
 					id: "013994473C28AB05"
-					item: "gtceu:turbine_rotor"
+					item: { count: 1, id: "gtceu:turbine_rotor" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "221D84FA27655688"
-					item: "gtceu:turbine_rotor"
+					item: { count: 1, id: "gtceu:turbine_rotor" }
 					optional_task: true
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.nuclear_turbine.title}"
 			x: 8.5d
 			y: 9.0d
 		}
 		{
-			dependencies: [
-				"58264E007C2D7CC6"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.refrigerant_pellet.desc}"
-			]
+			dependencies: ["58264E007C2D7CC6"]
 			id: "08195E9FA1396936"
 			shape: "hexagon"
-			subtitle: "{quests.extreme_voltage.refrigerant_pellet.subtitle}"
 			tasks: [
 				{
 					id: "1B4C7B8C2EDFE595"
@@ -2033,11 +1458,10 @@
 				}
 				{
 					id: "0AEA0612B833D029"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.refrigerant_pellet.title}"
 			x: 20.5d
 			y: 7.5d
 		}
@@ -2046,54 +1470,37 @@
 				"77CB4AE5B3AF5263"
 				"4AD41E9FA7814EA1"
 			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.reactor_components.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.reactor_components.desc.2}"
-			]
 			id: "63A8FE8F9C8EB5B3"
-			subtitle: "{quests.extreme_voltage.reactor_components.subtitle}"
 			tasks: [
 				{
 					id: "7028407F5DD546D0"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 				{
 					id: "60F14B9B805089B6"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 				{
 					id: "4D51D81460571013"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.reactor_components.title}"
 			x: 11.5d
 			y: 5.5d
 		}
 		{
-			dependencies: [
-				"7AC97F7850E31D95"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.moderate_core.desc}"
-			]
+			dependencies: ["7AC97F7850E31D95"]
 			id: "1E36CD12298820D8"
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.moderate_core.subtitle}"
 			tasks: [
 				{
 					id: "635E7373EFE78BC3"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 				{
 					id: "473E7CBA4AEEEE6E"
@@ -2105,66 +1512,39 @@
 			y: 12.5d
 		}
 		{
-			dependencies: [
-				"5EC5566546591DEE"
-			]
-			description: [
-				"{quests.extreme_voltage.large_miner.desc}"
-			]
+			dependencies: ["5EC5566546591DEE"]
 			id: "3F77D528961D5C5E"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.extreme_voltage.large_miner.subtitle}"
 			tasks: [{
 				id: "4FDF7AC6D093F2EF"
-				item: "gtceu:ev_large_miner"
+				item: { count: 1, id: "gtceu:ev_large_miner" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.large_miner.title}"
 			x: 7.0d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"2979AFD231E5B37B"
-			]
-			description: [
-				"{quests.extreme_voltage.important_info.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.important_info.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.important_info.desc.3}"
-			]
-			icon: "minecraft:spyglass"
+			dependencies: ["2979AFD231E5B37B"]
 			id: "6B0F3D40AFA5752E"
 			shape: "circle"
-			subtitle: "{quests.extreme_voltage.important_info.subtitle}"
 			tasks: [{
 				id: "5B63F65364A3B60C"
-				title: "{quests.extreme_voltage.important_info.task}"
 				type: "checkmark"
 			}]
-			title: "{quests.extreme_voltage.important_info.title}"
 			x: -2.5d
 			y: 8.0d
 		}
 		{
-			dependencies: [
-				"4EA8888B12D75BF1"
-			]
-			description: [
-				"{quests.extreme_voltage.dense_lead.desc}"
-			]
+			dependencies: ["4EA8888B12D75BF1"]
 			hide_dependency_lines: true
 			id: "0E2E93BE3364722D"
 			shape: "circle"
-			subtitle: "{quests.extreme_voltage.dense_lead.subtitle}"
 			tasks: [{
 				id: "29D60AEA73DBEA7F"
-				item: "gtceu:dense_lead_plate"
+				item: { count: 1, id: "gtceu:dense_lead_plate" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.dense_lead.title}"
 			x: 6.0d
 			y: 8.0d
 		}
@@ -2173,222 +1553,140 @@
 				"236F53188110F6D5"
 				"00202200344F3456"
 			]
-			description: [
-				"{quests.extreme_voltage.ostrum_dust.desc}"
-			]
-			icon: "gtceu:ostrum_iodide_dust"
 			id: "5FA09DA68D309548"
-			subtitle: "{quests.extreme_voltage.ostrum_dust.subtitle}"
 			tasks: [
 				{
 					id: "5043B2468060D522"
-					item: "gtceu:ostrum_dust"
+					item: { count: 1, id: "gtceu:ostrum_dust" }
 					type: "item"
 				}
 				{
 					id: "71D7DE59D2AF4CD0"
-					item: "gtceu:ostrum_iodide_dust"
+					item: { count: 1, id: "gtceu:ostrum_iodide_dust" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.ostrum_dust.title}"
 			x: 14.5d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"04682CD04FE0A56E"
-			]
-			description: [
-				"{quests.extreme_voltage.tunsgten_line_step.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.tunsgten_line_step.desc.2}"
-			]
-			icon: "gtceu:ammonium_chloride_dust"
+			dependencies: ["04682CD04FE0A56E"]
 			id: "46C21375EEF494A4"
-			subtitle: "{quests.extreme_voltage.tunsgten_line_step.subtitle}"
 			tasks: [
 				{
 					id: "7892D81B01BDCACF"
-					item: "gtceu:ammonium_chloride_dust"
+					item: { count: 1, id: "gtceu:ammonium_chloride_dust" }
 					type: "item"
 				}
 				{
 					id: "12E9AD5C0E82A18A"
-					item: "gtceu:sodium_bicarbonate_dust"
+					item: { count: 1, id: "gtceu:sodium_bicarbonate_dust" }
 					type: "item"
 				}
 				{
 					id: "7181A4757C0936E2"
-					item: "gtceu:soda_ash_dust"
+					item: { count: 1, id: "gtceu:soda_ash_dust" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.tunsgten_line_step.title}"
 			x: -3.75d
 			y: -5.5d
 		}
 		{
-			dependencies: [
-				"04682CD04FE0A56E"
-			]
-			description: [
-				"{quests.extreme_voltage.tunsgten_line_step_2.desc}"
-			]
+			dependencies: ["04682CD04FE0A56E"]
 			id: "2931F887548A4A64"
-			subtitle: "{quests.extreme_voltage.tunsgten_line_step_2.subtitle}"
 			tasks: [{
 				id: "2728C74890607FD0"
-				item: "tfg:tungsten_oxide_dust"
+				item: { count: 1, id: "tfg:tungsten_oxide_dust" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.tunsgten_line_step_2.title}"
 			x: -2.75d
 			y: -4.5d
 		}
 		{
-			dependencies: [
-				"3A2E442E4D84C891"
-			]
-			description: [
-				"{quests.extreme_voltage.epichlorohydrin.desc}"
-			]
+			dependencies: ["3A2E442E4D84C891"]
 			hide_dependency_lines: true
-			icon: "gtceu:epichlorohydrin_bucket"
 			id: "146E086823CEEF7A"
 			tasks: [
 				{
 					id: "7E1FFA943BAECDB9"
-					item: "gtceu:epichlorohydrin_bucket"
+					item: { count: 1, id: "gtceu:epichlorohydrin_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "5FE5EC623F1412C0"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.epichlorohydrin.title}"
 			x: -8.5d
 			y: 3.5d
 		}
 		{
-			dependencies: [
-				"3A2E442E4D84C891"
-			]
-			description: [
-				"{quests.extreme_voltage.phenol.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.phenol.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.phenol.desc.3}"
-			]
+			dependencies: ["3A2E442E4D84C891"]
 			hide_dependency_lines: true
-			icon: "gtceu:phenol_bucket"
 			id: "431063775DFA1519"
 			tasks: [
 				{
 					id: "6452431C90671E6D"
-					item: "gtceu:phenol_bucket"
+					item: { count: 1, id: "gtceu:phenol_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "282831A0E103E0CE"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.phenol.title}"
 			x: -9.0d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"3A2E442E4D84C891"
-			]
-			description: [
-				"{quests.extreme_voltage.acetone.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.acetone.desc.2}"
-			]
+			dependencies: ["3A2E442E4D84C891"]
 			hide_dependency_lines: true
-			icon: "gtceu:acetone_bucket"
 			id: "461ABF74A9406752"
 			tasks: [
 				{
 					id: "4CE653FC4E438F02"
-					item: "gtceu:acetone_bucket"
+					item: { count: 1, id: "gtceu:acetone_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "2BB3BED0A7927EDC"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.acetone.title}"
 			x: -8.5d
 			y: 5.5d
 		}
 		{
-			dependencies: [
-				"2979AFD231E5B37B"
-			]
-			description: [
-				"{quests.extreme_voltage.radiation.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.radiation.desc.2}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.radiation.desc.3}"
-			]
-			icon: "createdeco:decal_radioactive"
+			dependencies: ["2979AFD231E5B37B"]
 			id: "4AD96212525517CD"
 			shape: "circle"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.radiation.subtitle}"
 			tasks: [{
 				id: "4122324E4B17FA99"
-				title: "{quests.extreme_voltage.radiation.task}"
 				type: "checkmark"
 			}]
-			title: "{quests.extreme_voltage.radiation.title}"
 			x: 3.0d
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"5EC5566546591DEE"
-			]
-			description: [
-				"{quests.extreme_voltage.advanced_fluid_rig.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.advanced_fluid_rig.desc.2}"
-			]
+			dependencies: ["5EC5566546591DEE"]
 			id: "34D8F961B341868B"
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.advanced_fluid_rig.subtitle}"
 			tasks: [{
 				id: "465060D7C5F956A4"
-				item: "gtceu:hv_fluid_drilling_rig"
+				item: { count: 1, id: "gtceu:hv_fluid_drilling_rig" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.advanced_fluid_rig.title}"
 			x: 9.75d
 			y: -4.5d
 		}
 		{
-			dependencies: [
-				"5CF58F7CBE255585"
-			]
-			description: [
-				"{quests.extreme_voltage.large_generators.desc}"
-				""
-				"{ \"text\": \"▶▶▶▶▶▶▶\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2CDB9778C7A30044\" } }"
-			]
+			dependencies: ["5CF58F7CBE255585"]
 			disable_toast: true
 			id: "40CBACE41B71C011"
 			optional: true
@@ -2396,107 +1694,65 @@
 			size: 1.5d
 			tasks: [{
 				id: "656484D8CCA0018E"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(gtceu:large_combustion_engine)item(gtceu:gas_large_turbine))"
-					}
-				}
-				title: "{quests.extreme_voltage.large_generators.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:large_combustion_engine)item(gtceu:gas_large_turbine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.large_generators.title}"
 			x: 3.0d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"43BBB9074608F9B1"
-			]
-			description: [
-				"{quests.extreme_voltage.btx.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.btx.desc.2}"
-			]
-			icon: "tfg:btx_fuel_bucket"
+			dependencies: ["43BBB9074608F9B1"]
 			id: "601B05D5F3888C74"
 			optional: true
 			shape: "octagon"
 			size: 1.5d
-			subtitle: "{quests.extreme_voltage.btx.subtitle}"
 			tasks: [
 				{
 					id: "1EC8E5CE7DD21191"
-					item: "tfg:btx_fuel_bucket"
+					item: { count: 1, id: "tfg:btx_fuel_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "2A71DF31AAA0CD3D"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.btx.title}"
 			x: -5.5d
 			y: -4.5d
 		}
 		{
-			dependencies: [
-				"601B05D5F3888C74"
-			]
-			description: [
-				"{quests.extreme_voltage.btx_catalyser.desc}"
-			]
+			dependencies: ["601B05D5F3888C74"]
 			id: "3EC1D337D9FC3F1B"
 			optional: true
-			subtitle: "{quests.extreme_voltage.btx_catalyser.subtitle}"
 			tasks: [{
 				id: "55930B83D1BA6672"
-				item: "tfg:catalyser_pt_re_zsm"
+				item: { count: 1, id: "tfg:catalyser_pt_re_zsm" }
 				type: "item"
 			}]
-			title: "{quests.extreme_voltage.btx_catalyser.title}"
 			x: -5.5d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"3EC1D337D9FC3F1B"
-			]
-			description: [
-				"{quests.extreme_voltage.btx_loop.desc.1}"
-				"{@pagebreak}"
-				"{quests.extreme_voltage.btx_loop.desc.2}"
-			]
+			dependencies: ["3EC1D337D9FC3F1B"]
 			id: "38184C7BA01A9B5B"
 			optional: true
 			shape: "circle"
-			subtitle: "{quests.extreme_voltage.btx_loop.subtitle}"
 			tasks: [{
 				id: "2515CD0C40ED29E6"
 				type: "checkmark"
 			}]
-			title: "{quests.extreme_voltage.btx_loop.title}"
 			x: -5.5d
 			y: -7.0d
 		}
 		{
-			dependencies: [
-				"617CF3335584DC8D"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.extreme_voltage.heat_battery.desc}"
-			]
+			dependencies: ["617CF3335584DC8D"]
 			id: "26AA29016BA23396"
-			subtitle: "{quests.extreme_voltage.heat_battery.subtitle}"
 			tasks: [
 				{
 					id: "5C9A37E905A4030F"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 				{
 					id: "7B355A4ECACCBE5C"
@@ -2518,91 +1774,63 @@
 				"77CB4AE5B3AF5263"
 				"4AD41E9FA7814EA1"
 			]
-			description: [
-				"{quests.extreme_voltage.nichromium_iode.desc}"
-			]
-			icon: "tfg:nichromium_iodomethylate_bucket"
 			id: "5CF70AC24D269279"
-			subtitle: "{quests.extreme_voltage.nichromium_iode.subtitle}"
 			tasks: [
 				{
 					id: "29015E8328231929"
-					item: "tfg:iodomethane_bucket"
+					item: { count: 1, id: "tfg:iodomethane_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "195713F766EF130A"
-					item: "tfg:nichromium_iodomethylate_bucket"
+					item: { count: 1, id: "tfg:nichromium_iodomethylate_bucket" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "20D7CE8211E091A6"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.extreme_voltage.nichromium_iode.title}"
 			x: 10.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"5EC5566546591DEE"
-			]
-			description: [
-				"{quests.extreme_voltage.tungsten_carbide_tools.desc}"
-			]
-			icon: "gtceu:ev_tungsten_carbide_drill"
+			dependencies: ["5EC5566546591DEE"]
 			id: "77126BE617215A17"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.extreme_voltage.tungsten_carbide_tools.subtitle}"
 			tasks: [
 				{
 					id: "639039222D6F4B30"
-					item: "gtceu:tungsten_carbide_ingot"
+					item: { count: 1, id: "gtceu:tungsten_carbide_ingot" }
 					type: "item"
 				}
 				{
 					id: "3B578E54D11D2CA5"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:ev_tungsten_carbide_drill)item(gtceu:ev_tungsten_carbide_screwdriver)item(gtceu:ev_tungsten_carbide_wrench)item(gtceu:ev_tungsten_carbide_chainsaw)item(gtceu:ev_tungsten_carbide_buzzsaw)item(gtceu:ev_tungsten_carbide_wire_cutter))"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:ev_tungsten_carbide_drill)item(gtceu:ev_tungsten_carbide_screwdriver)item(gtceu:ev_tungsten_carbide_wrench)item(gtceu:ev_tungsten_carbide_chainsaw)item(gtceu:ev_tungsten_carbide_buzzsaw)item(gtceu:ev_tungsten_carbide_wire_cutter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.extreme_voltage.tungsten_carbide_tools.task}"
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.tungsten_carbide_tools.title}"
 			x: 5.5d
 			y: -5.5d
 		}
 		{
-			dependencies: [
-				"7F4E529627AD9148"
-			]
-			description: [
-				"{quests.extreme_voltage.tungsten_rotor.desc}"
-			]
-			icon: "gtceu:turbine_rotor"
+			dependencies: ["7F4E529627AD9148"]
 			id: "4C5311FA9B46D115"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.extreme_voltage.tungsten_rotor.subtitle}"
 			tasks: [
 				{
 					id: "4D980D7F2A4B5731"
-					item: "tfg:tungsten_bismuth_oxide_composite_ingot"
+					item: { count: 1, id: "tfg:tungsten_bismuth_oxide_composite_ingot" }
 					type: "item"
 				}
 				{
 					id: "23C3B067A4087DA2"
-					item: "gtceu:turbine_rotor"
+					item: { count: 1, id: "gtceu:turbine_rotor" }
 					optional_task: true
 					type: "item"
 				}
@@ -2611,79 +1839,50 @@
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"5FA09DA68D309548"
-			]
-			description: [
-				"{quests.extreme_voltage.ostrum_tools.desc}"
-			]
+			dependencies: ["5FA09DA68D309548"]
 			id: "21A1AB93A5B6F729"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.extreme_voltage.ostrum_tools.subtitle}"
 			tasks: [
 				{
 					id: "5E09DBF8B5973CA6"
-					item: "gtceu:ostrum_iodide_ingot"
+					item: { count: 1, id: "gtceu:ostrum_iodide_ingot" }
 					type: "item"
 				}
 				{
 					id: "318864D5687CE68B"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:ev_ostrum_iodide_drill)item(gtceu:ev_ostrum_iodide_screwdriver)item(gtceu:ev_ostrum_iodide_wrench)item(gtceu:ev_ostrum_iodide_chainsaw)item(gtceu:ev_ostrum_iodide_buzzsaw)item(gtceu:ev_ostrum_iodide_wire_cutter))"
-						}
-					}
-					title: "{quests.extreme_voltage.ostrum_tools.task}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:ev_ostrum_iodide_drill)item(gtceu:ev_ostrum_iodide_screwdriver)item(gtceu:ev_ostrum_iodide_wrench)item(gtceu:ev_ostrum_iodide_chainsaw)item(gtceu:ev_ostrum_iodide_buzzsaw)item(gtceu:ev_ostrum_iodide_wire_cutter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{quests.extreme_voltage.ostrum_tools.title}"
 			x: 13.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"52AB0BDC64293253"
-			]
-			description: [
-				"{quests.extreme_voltage.rocket_t2_rotor.desc}"
-			]
+			dependencies: ["52AB0BDC64293253"]
 			id: "2DA61F29B0CB6141"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.extreme_voltage.rocket_t2_rotor.subtitle}"
 			tasks: [{
 				id: "62FB9023A96410C3"
-				item: "gtceu:turbine_rotor"
+				item: { count: 1, id: "gtceu:turbine_rotor" }
 				type: "item"
 			}]
 			x: -5.5d
 			y: 4.5d
 		}
 		{
-			dependencies: [
-				"691A36800DC755C1"
-			]
-			description: [
-				"{quests.extreme_voltage.mo_si_b.desc}"
-			]
+			dependencies: ["691A36800DC755C1"]
 			id: "65B835976B0AA1E9"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.extreme_voltage.mo_si_b.subtitle}"
 			tasks: [{
 				id: "3080CD336ACCEE9E"
-				item: "gtceu:turbine_rotor"
+				item: { count: 1, id: "gtceu:turbine_rotor" }
 				type: "item"
 			}]
 			x: 23.5d
 			y: 4.5d
 		}
 	]
-	subtitle: [
-		"{quests.extreme_voltage.subtitle}"
-	]
-	title: "{quests.extreme_voltage}"
 }

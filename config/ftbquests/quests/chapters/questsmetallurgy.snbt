@@ -3,7 +3,6 @@
 	default_quest_shape: ""
 	filename: "questsmetallurgy"
 	group: "3C4612A920658A7E"
-	icon: "gtceu:wrought_iron_ingot"
 	id: "5F560FF28458A555"
 	order_index: 2
 	quest_links: [
@@ -16,7 +15,6 @@
 			y: -26.0d
 		}
 		{
-			icon: "tfc:metal/lamp/blue_steel"
 			id: "227B6C88FFE99435"
 			linked_quest: "4EBABACAB444244D"
 			shape: "heart"
@@ -59,200 +57,125 @@
 	]
 	quests: [
 		{
-			dependencies: [
-				"003EB186944BD36E"
-			]
-			description: [
-				"{quests.metal_age.this_is_a_bucket.desc}"
-			]
+			dependencies: ["003EB186944BD36E"]
 			id: "25551B8DB67BE0A9"
 			shape: "gear"
 			size: 4.0d
-			subtitle: "{quests.metal_age.this_is_a_bucket.subtitle}"
 			tasks: [{
 				id: "4AB43F0CB3DCFD4B"
-				item: "minecraft:bucket"
+				item: { count: 1, id: "minecraft:bucket" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.this_is_a_bucket.title}"
 			x: 13.5d
 			y: -26.0d
 		}
 		{
-			dependencies: [
-				"56CA2EB7812529C5"
-			]
-			description: [
-				"{quests.metal_age.redblu_buckets.desc}"
-			]
+			dependencies: ["56CA2EB7812529C5"]
 			id: "003EB186944BD36E"
 			size: 1.0d
-			subtitle: "{quests.metal_age.redblu_buckets.subtitle}"
 			tasks: [
 				{
 					id: "7218CBCCA313343B"
-					item: "tfc:metal/bucket/red_steel"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/bucket/red_steel" }
 					type: "item"
-					weak_nbt_match: true
 				}
 				{
 					id: "41001037515E3120"
-					item: "tfc:metal/bucket/blue_steel"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/bucket/blue_steel" }
 					type: "item"
-					weak_nbt_match: true
 				}
 			]
-			title: "{quests.metal_age.redblu_buckets.title}"
 			x: 16.5d
 			y: -26.0d
 		}
 		{
-			dependencies: [
-				"7E0239E9CC73F09F"
-			]
-			description: [
-				"{quests.metal_age.black_steel_anvil.desc}"
-			]
+			dependencies: ["7E0239E9CC73F09F"]
 			id: "52DAF93E2F3D688A"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.black_steel_anvil.subtitle}"
 			tasks: [{
 				id: "5E7E9401FF7C5402"
-				item: "tfc:metal/anvil/black_steel"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/black_steel" }
 				type: "item"
-				weak_nbt_match: true
 			}]
-			title: "{quests.metal_age.black_steel_anvil.title}"
 			x: 26.5d
 			y: -26.0d
 		}
 		{
-			dependencies: [
-				"5996A3A0D475B8A6"
-			]
-			description: [
-				"{quests.metal_age.steel_anvil.desc}"
-			]
+			dependencies: ["5996A3A0D475B8A6"]
 			guide_page: "tfc:field_guide tfc:mechanics/steel"
 			id: "04DE7C58F20B535A"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.steel_anvil.subtitle}"
 			tasks: [{
 				id: "338F94FE331E0954"
-				item: "tfc:metal/anvil/steel"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/steel" }
 				type: "item"
-				weak_nbt_match: true
 			}]
-			title: "{quests.metal_age.steel_anvil.title}"
 			x: 26.5d
 			y: -32.0d
 		}
 		{
-			dependencies: [
-				"0A92F5C4BB6AF972"
-			]
-			description: [
-				"{quests.metal_age.wrought_iron_anvil.desc}"
-			]
+			dependencies: ["0A92F5C4BB6AF972"]
 			guide_page: "tfc:field_guide tfc:tfg_tips/anvil_working_guide"
 			id: "174DA15847665CF8"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.wrought_iron_anvil.subtitle}"
 			tasks: [{
 				id: "0E566B2921529CFE"
-				item: "tfc:metal/anvil/wrought_iron"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/anvil/wrought_iron" }
 				type: "item"
-				weak_nbt_match: true
 			}]
-			title: "{quests.metal_age.wrought_iron_anvil.title}"
 			x: 9.0d
 			y: -32.0d
 		}
 		{
-			dependencies: [
-				"133DB645B6E0585A"
-			]
-			description: [
-				"{quests.metal_age.bronze_anvil.desc}"
-			]
+			dependencies: ["133DB645B6E0585A"]
 			guide_page: "tfc:field_guide tfc:tfg_tips/anvil_working_guide"
 			id: "3C173357029AB649"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.bronze_anvil.subtitle}"
 			tasks: [{
 				id: "19778123CAB30DAA"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:bronze_anvils)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfc:bronze_anvils"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:bronze_anvils)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.bronze_anvil.title}"
 			x: 2.0d
 			y: -32.0d
 		}
 		{
-			dependencies: [
-				"48A8E3210B2BAE1C"
-			]
-			description: [
-				"{quests.metal_age.weld_bronze_ingots.desc}"
-			]
+			dependencies: ["48A8E3210B2BAE1C"]
 			id: "133DB645B6E0585A"
-			subtitle: "{quests.metal_age.weld_bronze_ingots.subtitle}"
 			tasks: [{
 				id: "497C431206F498A5"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(gtceu:bronze_double_ingot)item(gtceu:black_bronze_double_ingot)item(gtceu:bismuth_bronze_double_ingot))"
-					}
-				}
-				title: "{quests.tasktype.item.any} #c:double_ingots/bronze"
+				item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:bronze_double_ingot)item(gtceu:black_bronze_double_ingot)item(gtceu:bismuth_bronze_double_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.weld_bronze_ingots.title}"
 			x: 2.0d
 			y: -29.5d
 		}
 		{
-			dependencies: [
-				"3C173357029AB649"
-			]
-			description: [
-				"{quests.metal_age.bloomery.desc}"
-			]
+			dependencies: ["3C173357029AB649"]
 			guide_page: "tfc:field_guide tfc:mechanics/bloomery"
 			id: "0A92F5C4BB6AF972"
 			size: 2.0d
-			subtitle: "{quests.metal_age.bloomery.subtitle}"
 			tasks: [
 				{
 					id: "323A28991DD98C8D"
-					item: "tfc:bloomery"
+					item: { count: 1, id: "tfc:bloomery" }
 					type: "item"
 				}
 				{
 					id: "15B937178A5E5D8E"
-					item: "tfc:raw_iron_bloom"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:raw_iron_bloom" }
 					type: "item"
-					weak_nbt_match: true
 				}
 				{
 					id: "38651A52735D8872"
-					item: "gtceu:wrought_iron_ingot"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:wrought_iron_ingot" }
 					type: "item"
-					weak_nbt_match: true
 				}
 			]
-			title: "{quests.metal_age.bloomery.title}"
 			x: 5.0d
 			y: -32.0d
 		}
@@ -262,141 +185,91 @@
 				"7CD2922D9F6FA6C5"
 				"00B22730B33CB4DB"
 			]
-			description: [
-				"{quests.metal_age.blast_furnace.desc}"
-			]
 			guide_page: "tfc:field_guide tfc:tfg_tips/blast_furnace_tips"
-			icon: "tfc:blast_furnace"
 			id: "5996A3A0D475B8A6"
 			size: 2.0d
-			subtitle: "{quests.metal_age.blast_furnace.subtitle}"
 			tasks: [
 				{
 					id: "3A2A3286F594F977"
-					item: "tfc:blast_furnace"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:blast_furnace" }
 					type: "item"
 				}
 				{
 					id: "0EE45FC2BA2E363E"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:tuyeres)"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:tuyeres)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.tasktype.item.any} #tfc:tuyeres"
 					type: "item"
 				}
 				{
 					id: "35F0EFF2E4A514E3"
-					item: "tfc:bellows"
+					item: { count: 1, id: "tfc:bellows" }
 					type: "item"
 				}
 				{
 					id: "5115EB2096C8E86C"
-					item: "tfc:metal/ingot/pig_iron"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/pig_iron" }
 					type: "item"
-					weak_nbt_match: true
 				}
 				{
 					id: "2153FE85D0898117"
-					item: "gtceu:steel_ingot"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:steel_ingot" }
 					type: "item"
-					weak_nbt_match: true
 				}
 			]
-			title: "{quests.metal_age.blast_furnace.title}"
 			x: 23.5d
 			y: -32.0d
 		}
 		{
-			description: [
-				"{quests.metal_age.bellows.desc}"
-			]
 			guide_page: "tfc:field_guide tfc:mechanics/bellows"
 			hide_dependency_lines: true
 			id: "021D3DEEB15A3D17"
-			subtitle: "{quests.metal_age.bellows.subtitle}"
 			tasks: [{
 				id: "588EB07E980386F9"
-				item: "tfc:bellows"
+				item: { count: 1, id: "tfc:bellows" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.bellows.title}"
 			x: 7.0d
 			y: -34.0d
 		}
 		{
-			dependencies: [
-				"5A936E9BCF30AA3D"
-			]
+			dependencies: ["5A936E9BCF30AA3D"]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.metal_age.kaolin_clay.desc}"
-			]
 			guide_page: "tfc:field_guide tfc:mechanics/surface_kaolin"
 			id: "72F1C122FC26229C"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.kaolin_clay.subtitle}"
 			tasks: [{
 				id: "673D38EB62FFD65F"
-				item: "tfc:kaolin_clay"
-				match_nbt: false
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:kaolin_clay" }
 				type: "item"
-				weak_nbt_match: true
 			}]
-			title: "{quests.metal_age.kaolin_clay.title}"
 			x: 14.0d
 			y: -33.0d
 		}
 		{
-			dependencies: [
-				"5A936E9BCF30AA3D"
-			]
+			dependencies: ["5A936E9BCF30AA3D"]
 			dependency_requirement: "one_started"
-			description: [
-				"{quests.metal_age.overworld_graphite.desc}"
-			]
-			icon: "tfc:ore/graphite/gabbro"
 			id: "53E1383F12EC6765"
 			optional: true
 			shape: "diamond"
-			subtitle: "{quests.metal_age.overworld_graphite.subtitle}"
 			tasks: [{
 				id: "25A552657AFA7BC2"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.overworld_graphite.title}"
 			x: 12.0d
 			y: -30.5d
 		}
 		{
-			dependencies: [
-				"5A936E9BCF30AA3D"
-			]
+			dependencies: ["5A936E9BCF30AA3D"]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.metal_age.graphite.desc}"
-			]
-			icon: "tfc:powder/graphite"
 			id: "31CE13462759950C"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.graphite.subtitle}"
 			tasks: [{
 				id: "6B0C9D862BFD27BC"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(gtceu:raw_graphite)item(gtceu:rich_raw_graphite)item(gtceu:poor_raw_graphite)item(gtceu:graphite_dust)item(gtceu:crushed_graphite_ore))"
-					}
-				}
-				title: "{quests.metal_age.graphite.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:raw_graphite)item(gtceu:rich_raw_graphite)item(gtceu:poor_raw_graphite)item(gtceu:graphite_dust)item(gtceu:crushed_graphite_ore))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.graphite.title}"
 			x: 14.0d
 			y: -31.0d
 		}
@@ -405,104 +278,61 @@
 				"72F1C122FC26229C"
 				"31CE13462759950C"
 			]
-			description: [
-				"{quests.metal_age.fire_clay.desc}"
-			]
 			guide_page: "tfc:field_guide tfc:mechanics/fire_clay"
 			id: "2C76EE197C14B0DC"
 			size: 2.0d
-			subtitle: "{quests.metal_age.fire_clay.subtitle}"
 			tasks: [{
 				count: 5L
 				id: "71DAE9C9C0192316"
-				item: "tfc:fire_clay"
+				item: { count: 1, id: "tfc:fire_clay" }
 				type: "item"
-				weak_nbt_match: true
 			}]
-			title: "{quests.metal_age.fire_clay.title}"
 			x: 17.0d
 			y: -32.0d
 		}
 		{
-			dependencies: [
-				"2C76EE197C14B0DC"
-			]
-			description: [
-				"{quests.metal_age.crucible.desc}"
-			]
+			dependencies: ["2C76EE197C14B0DC"]
 			guide_page: "tfc:field_guide tfc:mechanics/crucible"
-			icon: "tfc:crucible"
 			id: "12CB3B9ADC586521"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.crucible.subtitle}"
 			tasks: [{
 				id: "5F344E4EF2AD2CE3"
-				item: "tfc:crucible"
+				item: { count: 1, id: "tfc:crucible" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.crucible.title}"
 			x: 20.5d
 			y: -30.0d
 		}
 		{
-			dependencies: [
-				"48A8E3210B2BAE1C"
-			]
-			description: [
-				"{quests.metal_age.anvil_recycling.desc}"
-			]
-			icon: "tfc:firepit"
+			dependencies: ["48A8E3210B2BAE1C"]
 			id: "3B2550394C94CEC9"
 			shape: "circle"
 			size: 1.0d
-			subtitle: "{quests.metal_age.anvil_recycling.subtitle}"
 			tasks: [{
 				id: "6C6A16120567D008"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.anvil_recycling.title}"
 			x: 0.0d
 			y: -29.5d
 		}
 		{
-			dependencies: [
-				"3C173357029AB649"
-			]
-			description: [
-				"{quests.metal_age.mining.desc}"
-			]
+			dependencies: ["3C173357029AB649"]
 			guide_page: "tfc:field_guide tfc:tfg_ores/ore_basics"
-			icon: "gtceu:bronze_mining_hammer"
 			id: "234B68E86F72C29E"
-			subtitle: "{quests.metal_age.mining.subtitle}"
 			tasks: [
 				{
 					id: "42657F198063D88B"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:tools/mining_hammers)"
-						}
-					}
-					title: "{quests.tasktype.item.any} #c:tools/mining_hammers"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:tools/mining_hammers)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "12AEBC829B021ACE"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:rope_ladders)"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:rope_ladders)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.tasktype.item.any} #tfg:rope_ladders"
 					type: "item"
 				}
 			]
-			title: "{quests.metal_age.mining.title}"
 			x: -0.5d
 			y: -32.0d
 		}
@@ -512,98 +342,72 @@
 				"3A7EAA08E124010D"
 			]
 			dependency_requirement: "one_started"
-			description: [
-				"{quests.metal_age.beneath_kaolin.desc}"
-			]
 			id: "061116CF508D54F6"
 			optional: true
 			shape: "diamond"
-			subtitle: "{quests.metal_age.beneath_kaolin.subtitle}"
 			tasks: [{
 				biome: "tfg:nether/lush_hollow"
-				icon: "tfc:plant/blood_lily"
 				id: "5261A2540855D957"
-				title: "{quests.tasktype.travelto} tfg:nether/lush_hollow"
 				type: "biome"
 			}]
-			title: "{quests.metal_age.beneath_kaolin.title}"
 			x: 11.0d
 			y: -33.5d
 		}
 		{
-			dependencies: [
-				"2C76EE197C14B0DC"
-			]
+			dependencies: ["2C76EE197C14B0DC"]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.metal_age.fire_bricks.desc}"
-			]
 			guide_page: "tfc:field_guide tfc:mechanics/blast_furnace_insulation"
-			icon: "tfc:fire_bricks"
 			id: "7CD2922D9F6FA6C5"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.fire_bricks.subtitle}"
 			tasks: [
 				{
 					count: 4L
 					id: "26919640A9BC222C"
-					item: "tfc:fire_bricks"
+					item: { count: 1, id: "tfc:fire_bricks" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "42C0B7955F4E1A44"
-					item: "tfcbetterbf:insulation"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfcbetterbf:insulation" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 12L
 					id: "012401052AF71561"
-					item: {
-						id: "gtceu:wrought_iron_plate"
-						count: 12
-					}
+					item: { components: { "tfc:heat": { } }, count: 1, id: "gtceu:wrought_iron_plate" }
 					optional_task: true
 					type: "item"
-					weak_nbt_match: true
 				}
 			]
-			title: "{quests.metal_age.fire_bricks.title}"
 			x: 20.5d
 			y: -34.0d
 		}
 		{
-			dependencies: [
-				"2C76EE197C14B0DC"
-			]
-			description: [
-				"{quests.metal_age.fire_clay_products.desc}"
-			]
+			dependencies: ["2C76EE197C14B0DC"]
 			id: "0DB1BDFB493C5040"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.metal_age.fire_clay_products.subtitle}"
 			tasks: [
 				{
 					id: "50FAEE2106AD2BFE"
-					item: "tfc:crucible"
+					item: { count: 1, id: "tfc:crucible" }
 					type: "item"
 				}
 				{
 					id: "73561E6E6C7EEABA"
-					item: "tfc:ceramic/fire_ingot_mold"
+					item: { count: 1, id: "tfc:ceramic/fire_ingot_mold" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "7FB54E81CE55D1B7"
-					item: "tfc:ceramic/fire_brick"
+					item: { count: 1, id: "tfc:ceramic/fire_brick" }
 					type: "item"
 				}
 			]
-			title: "{quests.metal_age.fire_clay_products.title}"
 			x: 17.0d
 			y: -34.0d
 		}
@@ -612,71 +416,49 @@
 				"7CD2922D9F6FA6C5"
 				"5996A3A0D475B8A6"
 			]
-			description: [
-				"{quests.metal_age.fully_stacked_blast_furnace.desc}"
-			]
-			icon: "tfcbetterbf:insulated_fire_bricks"
 			id: "0DF072EF25B2628D"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.metal_age.fully_stacked_blast_furnace.subtitle}"
 			tasks: [
 				{
 					count: 20L
 					id: "55970B2D0D17C183"
-					item: "tfc:fire_bricks"
+					item: { count: 1, id: "tfc:fire_bricks" }
 					type: "item"
 				}
 				{
 					count: 20L
 					id: "7D122F795DD5ED22"
-					item: "tfcbetterbf:insulation"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfcbetterbf:insulation" }
 					optional_task: true
 					type: "item"
 				}
 			]
-			title: "{quests.metal_age.fully_stacked_blast_furnace.title}"
 			x: 23.5d
 			y: -34.0d
 		}
 		{
-			dependencies: [
-				"52DAF93E2F3D688A"
-			]
-			description: [
-				"{quests.metal_age.red_blu.desc}"
-			]
+			dependencies: ["52DAF93E2F3D688A"]
 			disable_toast: true
-			icon: "tfchotornot:tongs/red_steel"
 			id: "5792DDAA82895E67"
 			shape: "circle"
-			subtitle: "{quests.metal_age.red_blu.subtitle}"
 			tasks: [{
 				id: "63890641DCD6659F"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.red_blu.title}"
 			x: 24.0d
 			y: -26.0d
 		}
 		{
-			dependencies: [
-				"56CA2EB7812529C5"
-			]
-			description: [
-				"{quests.metal_age.red_steel_flask.desc}"
-			]
+			dependencies: ["56CA2EB7812529C5"]
 			id: "30D49878F3CEB08A"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.metal_age.red_steel_flask.subtitle}"
 			tasks: [{
 				id: "7394672B4D19B0B2"
-				item: "waterflasks:red_steel_flask"
+				item: { count: 1, id: "waterflasks:red_steel_flask" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.red_steel_flask.title}"
 			x: 17.0d
 			y: -27.5d
 		}
@@ -686,170 +468,95 @@
 				"6D04BAC5B215F90F"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.metal_age.redblu_anvil.desc}"
-			]
 			id: "56CA2EB7812529C5"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.metal_age.redblu_anvil.subtitle}"
 			tasks: [{
 				id: "20BCD64D8D893582"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:red_or_blue_anvil)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfc:red_or_blue_anvil"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:red_or_blue_anvil)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.redblu_anvil.title}"
 			x: 18.5d
 			y: -26.0d
 		}
 		{
-			dependencies: [
-				"3C173357029AB649"
-			]
-			description: [
-				"{quests.metal_age.bronze_goodies.desc}"
-			]
+			dependencies: ["3C173357029AB649"]
 			id: "26F07C926959FACF"
 			shape: "circle"
 			size: 1.5d
-			subtitle: "{quests.metal_age.bronze_goodies.subtitle}"
 			tasks: [{
 				id: "3AD41F7E9EE1076B"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.bronze_goodies.title}"
 			x: 2.0d
 			y: -34.5d
 		}
 		{
-			dependencies: [
-				"174DA15847665CF8"
-			]
-			description: [
-				"{quests.metal_age.wrought_iron_goodies.desc}"
-			]
-			icon: "create:chute"
+			dependencies: ["174DA15847665CF8"]
 			id: "20C2CE92459BE14A"
 			shape: "circle"
-			subtitle: "{quests.metal_age.wrought_iron_goodies.subtitle}"
 			tasks: [{
 				id: "60605AA92B6947D8"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.wrought_iron_goodies.title}"
 			x: 9.0d
 			y: -30.0d
 		}
 		{
-			dependencies: [
-				"174DA15847665CF8"
-			]
-			description: [
-				"{quests.metal_age.fire_clay_ingredients.desc}"
-			]
-			icon: "minecraft:cartography_table"
+			dependencies: ["174DA15847665CF8"]
 			id: "5A936E9BCF30AA3D"
 			shape: "circle"
-			subtitle: "{quests.metal_age.fire_clay_ingredients.subtitle}"
 			tasks: [{
 				id: "39CA01175999A291"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.fire_clay_ingredients.title}"
 			x: 11.5d
 			y: -32.0d
 		}
 		{
-			dependencies: [
-				"5A936E9BCF30AA3D"
-			]
-			description: [
-				"{quests.metal_age.overworld_kaolin.desc}"
-			]
-			icon: "tfc:plant/tree_fern"
+			dependencies: ["5A936E9BCF30AA3D"]
 			id: "68B7D07D57A103BE"
 			optional: true
 			shape: "diamond"
-			subtitle: "{quests.metal_age.overworld_kaolin.subtitle}"
 			tasks: [{
 				id: "14DF5B1544AB9BA9"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.overworld_kaolin.title}"
 			x: 11.0d
 			y: -30.5d
 		}
 		{
-			description: [
-				"{quests.metal_age.blast_furance_fuel.desc}"
-			]
 			hide_dependency_lines: true
 			id: "00B22730B33CB4DB"
-			subtitle: "{quests.metal_age.blast_furnace_fuel.subtitle}"
 			tasks: [{
 				id: "5133FF6E770AAB1C"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:blast_furnace_fuel)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfc:blast_furnace_fuel"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:blast_furnace_fuel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
-				weak_nbt_match: true
 			}]
-			title: "{quests.metal_age.blast_furnace_fuel.title}"
 			x: 20.5d
 			y: -32.0d
 		}
 		{
-			dependencies: [
-				"04DE7C58F20B535A"
-			]
-			description: [
-				"{quests.metal_age.steel_goodies.desc}"
-			]
+			dependencies: ["04DE7C58F20B535A"]
 			id: "0C9B7745D812555A"
 			shape: "circle"
 			size: 1.5d
-			subtitle: "{quests.metal_age.steel_goodies.subtitle}"
 			tasks: [{
 				id: "3EB7C3AE88950E4B"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.steel_goodies.title}"
 			x: 26.5d
 			y: -34.0d
 		}
 		{
-			dependencies: [
-				"52DAF93E2F3D688A"
-			]
-			description: [
-				"{quests.metal_age.black_steel_goodies.desc}"
-			]
-			icon: "gtceu:hp_steam_solid_boiler"
+			dependencies: ["52DAF93E2F3D688A"]
 			id: "2C7368B3F573B284"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{quests.metal_age.black_steel_goodies.subtitle}"
 			tasks: [{
 				id: "0CF65A33917DB2B4"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.metal_age.black_steel_goodies.title}"
 			x: 26.5d
 			y: -23.5d
 		}
@@ -858,543 +565,315 @@
 				"1CE0FF455668C145"
 				"04DE7C58F20B535A"
 			]
-			description: [
-				"{quests.metal_age.highcarb_black_steel.desc}"
-			]
-			icon: "tfc:metal/ingot/black_steel"
 			id: "7E0239E9CC73F09F"
-			subtitle: "{quests.metal_age.highcarb_black_steel.subtitle}"
 			tasks: [
 				{
 					id: "3FBF024C565CB67E"
-					item: "tfc:metal/ingot/pig_iron"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/pig_iron" }
 					type: "item"
 				}
 				{
 					id: "3D2B14604D281C6C"
-					item: "tfc:metal/ingot/weak_steel"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/weak_steel" }
 					type: "item"
 				}
 			]
-			title: "{quests.metal_age.highcarb_black_steel.title}"
 			x: 26.5d
 			y: -30.0d
 		}
 		{
-			dependencies: [
-				"5996A3A0D475B8A6"
-			]
-			description: [
-				"{quests.metal_age.weak_steel.desc}"
-			]
-			icon: "tfc:metal/ingot/weak_steel"
+			dependencies: ["5996A3A0D475B8A6"]
 			id: "1CE0FF455668C145"
-			subtitle: "{quests.metal_age.weak_steel.subtitle}"
 			tasks: [
 				{
 					id: "543388DB123E7328"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:nickel_ingot)item(gtceu:nickel_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_steel.task1}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:nickel_ingot)item(gtceu:nickel_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
-					weak_nbt_match: true
 				}
 				{
 					count: 2L
 					id: "7F829BA244BC77D5"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:steel_ingot)item(gtceu:steel_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_steel.task2}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:steel_ingot)item(gtceu:steel_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
-					weak_nbt_match: true
 				}
 				{
 					id: "3271DD5653C52CAB"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:black_bronze_ingot)item(gtceu:black_bronze_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_steel.task3}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:black_bronze_ingot)item(gtceu:black_bronze_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
-					weak_nbt_match: true
 				}
 			]
-			title: "{quests.metal_age.weak_steel.title}"
 			x: 23.5d
 			y: -30.0d
 		}
 		{
-			dependencies: [
-				"27FF92982A24BC4E"
-			]
-			description: [
-				"{quests.metal_age.highcarb_red_steel.desc}"
-			]
-			icon: "tfc:metal/ingot/red_steel"
+			dependencies: ["27FF92982A24BC4E"]
 			id: "5088768AAA28FCBA"
-			subtitle: "{quests.metal_age.highcarb_red_steel.subtitle}"
 			tasks: [
 				{
 					id: "3ED614851DD3DE35"
-					item: "tfc:metal/ingot/weak_red_steel"
-					match_nbt: false
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/weak_red_steel" }
 					type: "item"
-					weak_nbt_match: true
 				}
 				{
 					id: "2A068958F7451FFB"
-					item: "tfc:metal/ingot/black_steel"
-					match_nbt: false
+					item: { count: 1, id: "tfc:metal/ingot/black_steel" }
 					type: "item"
-					weak_nbt_match: true
 				}
 			]
-			title: "{quests.metal_age.highcarb_red_steel.title}"
 			x: 20.5d
 			y: -27.0d
 		}
 		{
-			dependencies: [
-				"5792DDAA82895E67"
-			]
-			description: [
-				"{quests.metal_age.weak_red_steel.desc}"
-			]
-			icon: "tfc:metal/ingot/weak_red_steel"
+			dependencies: ["5792DDAA82895E67"]
 			id: "27FF92982A24BC4E"
-			subtitle: "{quests.metal_age.weak_red_steel.subtitle}"
 			tasks: [
 				{
 					id: "2A22B3EA8DC577CE"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(create:brass_ingot)item(gtceu:brass_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_red_steel.brass}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(create:brass_ingot)item(gtceu:brass_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "2F0648CE3D1723DF"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:steel_ingot)item(gtceu:steel_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_red_steel.steel}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:steel_ingot)item(gtceu:steel_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "47F346E1C0F41655"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:rose_gold_ingot)item(gtceu:rose_gold_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_red_steel.rose_gold}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:rose_gold_ingot)item(gtceu:rose_gold_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "21434FAAA69D5BE0"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:metal/ingot/black_steel)item(gtceu:black_steel_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_red_steel.black_steel}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/ingot/black_steel)item(gtceu:black_steel_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{quests.metal_age.weak_red_steel.title}"
 			x: 22.0d
 			y: -27.0d
 		}
 		{
-			dependencies: [
-				"5792DDAA82895E67"
-			]
-			description: [
-				"{quests.metal_age.weak_blu_steel.desc}"
-			]
-			icon: "tfc:metal/ingot/weak_blue_steel"
+			dependencies: ["5792DDAA82895E67"]
 			id: "64F8A358EC3FEF45"
-			subtitle: "{quests.metal_age.weak_blu_steel.subtitle}"
 			tasks: [
 				{
 					count: 2L
 					id: "5331A323780B4B11"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:steel_ingot)item(gtceu:steel_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_blue_steel.steel}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:steel_ingot)item(gtceu:steel_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "2809FD951B82C54F"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:metal/ingot/black_steel)item(gtceu:black_steel_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_blue_steel.black_steel}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/ingot/black_steel)item(gtceu:black_steel_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "401EC1A9FBC759B8"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:bismuth_bronze_ingot)item(gtceu:bismuth_bronze_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_blue_steel.bismuth_bronze}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:bismuth_bronze_ingot)item(gtceu:bismuth_bronze_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "7350ECE723ABE8F4"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(gtceu:sterling_silver_ingot)item(gtceu:sterling_silver_dust))"
-						}
-					}
-					title: "{quests.metal_age.weak_blue_steel.sterling_silver}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(gtceu:sterling_silver_ingot)item(gtceu:sterling_silver_dust))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{quests.metal_age.weak_blu_steel.title}"
 			x: 22.0d
 			y: -25.0d
 		}
 		{
-			dependencies: [
-				"64F8A358EC3FEF45"
-			]
-			description: [
-				"{quests.metal_age.highcarb_blu_steel.desc}"
-			]
-			icon: "tfc:metal/ingot/blue_steel"
+			dependencies: ["64F8A358EC3FEF45"]
 			id: "6D04BAC5B215F90F"
-			subtitle: "{quests.metal_age.highcarb_blu_steel.subtitle}"
 			tasks: [
 				{
 					id: "0019B970BCA5A917"
-					item: "tfc:metal/ingot/weak_blue_steel"
-					match_nbt: false
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:metal/ingot/weak_blue_steel" }
 					type: "item"
-					weak_nbt_match: true
 				}
 				{
 					id: "2755C292E4E19530"
-					item: "tfc:metal/ingot/black_steel"
-					match_nbt: false
+					item: { count: 1, id: "tfc:metal/ingot/black_steel" }
 					type: "item"
-					weak_nbt_match: true
 				}
 			]
-			title: "{quests.metal_age.highcarb_blu_steel.title}"
 			x: 20.5d
 			y: -25.0d
 		}
 		{
-			dependencies: [
-				"3C173357029AB649"
-			]
-			description: [
-				"{quests.metal_age.copper_diving.desc}"
-			]
+			dependencies: ["3C173357029AB649"]
 			id: "70FE6706B43FC5FC"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.metal_age.copper_diving.subtitle}"
 			tasks: [
 				{
 					id: "63FC28D0F3FCDE11"
-					item: "create:copper_diving_boots"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "create:copper_diving_boots" }
 					type: "item"
 				}
 				{
 					id: "039434E2FD245F63"
-					item: "create:copper_diving_helmet"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "create:copper_diving_helmet" }
 					type: "item"
 				}
 				{
 					id: "58440049BDA56F74"
-					item: "create:copper_backtank"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "create:copper_backtank" }
 					type: "item"
 				}
 			]
-			title: "{quests.metal_age.copper_diving.title}"
 			x: -1.0d
 			y: -34.0d
 		}
 		{
-			dependencies: [
-				"72B3EA6588E18CCC"
-			]
+			dependencies: ["72B3EA6588E18CCC"]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.steam_age.organization.desc}"
-			]
-			icon: "create:clipboard"
 			id: "044DD42F4F1E900F"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.steam_age.organization.subtitle}"
 			tasks: [
 				{
 					id: "5833752A9D35D343"
-					item: "create:clipboard"
+					item: { count: 1, id: "create:clipboard" }
 					type: "item"
 				}
 				{
 					id: "1196FF8041001E3B"
-					item: "create:crafting_blueprint"
+					item: { count: 1, id: "create:crafting_blueprint" }
 					optional_task: true
 					type: "item"
 				}
 			]
-			title: "{quests.steam_age.organization.title}"
 			x: 17.0d
 			y: -29.5d
 		}
 		{
-			dependencies: [
-				"56CA2EB7812529C5"
-			]
-			description: [
-				"{quests.metal_age.temperature_protection.desc}"
-			]
+			dependencies: ["56CA2EB7812529C5"]
 			id: "310D96268266D787"
-			subtitle: "{quests.metal_age.temperature_protection.subtitle}"
 			tasks: [{
 				id: "334F07058A050458"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(tfc:metal/boots/red_steel)item(tfc:metal/chestplate/red_steel)item(tfc:metal/boots/blue_steel)item(minecraft:netherite_boots)item(create:netherite_diving_boots)item(tfc:metal/chestplate/blue_steel)item(create:netherite_backtank))"
-					}
-				}
-				title: "{quests.metal_age.temperature_protection.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:metal/boots/red_steel)item(tfc:metal/chestplate/red_steel)item(tfc:metal/boots/blue_steel)item(minecraft:netherite_boots)item(create:netherite_diving_boots)item(tfc:metal/chestplate/blue_steel)item(create:netherite_backtank))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.temperature_protection.title}"
 			x: 18.5d
 			y: -24.0d
 		}
 		{
-			dependencies: [
-				"174DA15847665CF8"
-			]
-			description: [
-				"{quests.metal_age.toolbelt.desc}"
-			]
-			icon: "toolbelt:belt"
+			dependencies: ["174DA15847665CF8"]
 			id: "1DEC710C3570D5D0"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.metal_age.toolbelt.subtitle}"
 			tasks: [
 				{
 					id: "0233F2A323C9FF6F"
-					item: "toolbelt:belt"
+					item: { count: 1, id: "toolbelt:belt" }
 					type: "item"
 				}
 				{
 					id: "09A674FE4BA67280"
-					item: "toolbelt:pouch"
+					item: { count: 1, id: "toolbelt:pouch" }
 					optional_task: true
 					type: "item"
 				}
 			]
-			title: "{quests.metal_age.toolbelt.title}"
 			x: 9.5d
 			y: -34.0d
 		}
 		{
-			dependencies: [
-				"48A8E3210B2BAE1C"
-			]
-			description: [
-				"{quests.metal_age.crafting_station.desc}"
-			]
+			dependencies: ["48A8E3210B2BAE1C"]
 			id: "5B860F2BECC8BC93"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.metal_age.crafting_station.subtitle}"
 			tasks: [{
 				id: "313114CA1558DD32"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:crafting_stations)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfg:crafting_stations"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:crafting_stations)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.metal_age.crafting_station.title}"
 			x: 4.0d
 			y: -29.5d
 		}
 		{
-			dependencies: [
-				"48A8E3210B2BAE1C"
-			]
-			description: [
-				"{quests.tfg_tips.treetap.desc}"
-			]
+			dependencies: ["48A8E3210B2BAE1C"]
 			guide_page: "tfc:field_guide tfc:arborfirmacraft/tree_tapping"
 			id: "0CBA3C295E99D8EA"
-			subtitle: "{quests.tfg_tips.treetap.subtitle}"
 			tasks: [{
 				id: "1ECEBAAF51B53A60"
-				item: "afc:tree_tap"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "afc:tree_tap" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.treetap.title}"
 			x: -1.5d
 			y: -26.0d
 		}
 		{
-			dependencies: [
-				"0CBA3C295E99D8EA"
-			]
-			description: [
-				"{quests.tfg_tips.find_syrup_tree.desc}"
-			]
+			dependencies: ["0CBA3C295E99D8EA"]
 			guide_page: "tfc:field_guide tfc:arborfirmacraft/making_syrups"
 			id: "199BCE58045C287B"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.tfg_tips.find_syrup_tree.subtitle}"
 			tasks: [{
-				icon: "tfc:wood/log/maple"
 				id: "04ABF554A826FE47"
+				observation_type: "block_tag"
 				observe_type: 1
 				timer: 0L
-				title: "{quests.tasktype.lookat} #tfg:syrup_logs"
 				to_observe: "#tfg:syrup_logs"
 				type: "observation"
 			}]
-			title: "{quests.tfg_tips.find_syrup_tree.title}"
 			x: -3.0d
 			y: -24.5d
 		}
 		{
-			dependencies: [
-				"0CBA3C295E99D8EA"
-			]
-			description: [
-				"{quests.tfg_tips.find_rosin_tree.desc}"
-			]
+			dependencies: ["0CBA3C295E99D8EA"]
 			id: "25E6F7B0D24450ED"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.tfg_tips.find_rosin_tree.subtitle}"
 			tasks: [{
-				icon: "tfc:wood/log/white_cedar"
 				id: "311F3B56B6F5B7FE"
+				observation_type: "block_tag"
 				observe_type: 1
 				timer: 0L
-				title: "{quests.tasktype.lookat} #tfg:rosin_logs"
 				to_observe: "#tfg:rosin_logs"
 				type: "observation"
 			}]
-			title: "{quests.tfg_tips.find_rosin_tree.title}"
 			x: -3.0d
 			y: -27.5d
 		}
 		{
-			dependencies: [
-				"0CBA3C295E99D8EA"
-			]
-			description: [
-				"{quests.tfg_tips.find_latex_tree.desc}"
-			]
+			dependencies: ["0CBA3C295E99D8EA"]
 			guide_page: "tfc:field_guide tfc:arborfirmacraft/making_rubber"
 			id: "6E7C02FA5ADAAC23"
-			subtitle: "{quests.tfg_tips.find_latex_tree.subtitle}"
 			tasks: [{
 				id: "707E07E621334EF4"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:latex_logs)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfg:latex_logs"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:latex_logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.find_latex_tree.title}"
 			x: -3.0d
 			y: -26.0d
 		}
 		{
-			dependencies: [
-				"25E6F7B0D24450ED"
-			]
-			description: [
-				"{quests.tfg_tips.create_conifer_rosin.desc}"
-			]
+			dependencies: ["25E6F7B0D24450ED"]
 			id: "2936976FC773ABE4"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.tfg_tips.create_conifer_rosin.subtitle}"
 			tasks: [{
 				id: "796AC0F7746DCA34"
-				item: "tfg:conifer_rosin"
+				item: { count: 1, id: "tfg:conifer_rosin" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.create_conifer_rosin.title}"
 			x: -4.5d
 			y: -29.0d
 		}
 		{
-			dependencies: [
-				"199BCE58045C287B"
-			]
-			description: [
-				"{quests.tfg_tips.create_tree_sugar.desc}"
-			]
+			dependencies: ["199BCE58045C287B"]
 			id: "4B1107DBEE8D3001"
 			optional: true
 			shape: "heart"
 			size: 1.0d
-			subtitle: "{quests.tfg_tips.create_tree_sugar.subtitle}"
 			tasks: [{
 				id: "48C600E6FF5B7C6E"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(afc:maple_sugar)item(afc:birch_sugar))"
-					}
-				}
-				title: "{quests.tfg_tips.create_tree_sugar.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item(afc:maple_sugar)item(afc:birch_sugar))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.create_tree_sugar.title}"
 			x: -4.5d
 			y: -24.5d
 		}
@@ -1404,18 +883,13 @@
 				"25E6F7B0D24450ED"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.create_sticky_resin.desc}"
-			]
 			id: "031F9DC9BD21FA16"
 			size: 1.0d
-			subtitle: "{quests.tfg_tips.create_sticky_resin.subtitle}"
 			tasks: [{
 				id: "5247370AEB8E24A2"
-				item: "gtceu:sticky_resin"
+				item: { count: 1, id: "gtceu:sticky_resin" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.create_sticky_resin.title}"
 			x: -4.5d
 			y: -27.5d
 		}
@@ -1425,69 +899,41 @@
 				"6E7C02FA5ADAAC23"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.create_rubber_ingot.desc}"
-			]
 			id: "34055D52D947FD7A"
 			size: 1.0d
-			subtitle: "{quests.tfg_tips.create_rubber_ingot.subtitle}"
 			tasks: [{
 				id: "097544AEABF80A81"
-				item: "gtceu:rubber_ingot"
+				item: { count: 1, id: "gtceu:rubber_ingot" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.create_rubber_ingot.title}"
 			x: -4.5d
 			y: -26.0d
 		}
 		{
-			dependencies: [
-				"174DA15847665CF8"
-			]
+			dependencies: ["174DA15847665CF8"]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.sloop_under_construction_materials.desc}"
-			]
 			guide_page: "tfc:field_guide tfc:firmaciv/sloop"
 			id: "1AF194B74265872C"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.tfg_tips.sloop_under_construction_materials.subtitle}"
 			tasks: [
 				{
 					count: 16L
 					disable_toast: true
 					id: "27D6B7DBAB9E0711"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(afc:wood/lumber/ironwood)item(tfc:wood/lumber/acacia)item(tfc:wood/lumber/ash)item(tfc:wood/lumber/aspen)item(tfc:wood/lumber/birch)item(tfc:wood/lumber/blackwood)item(tfc:wood/lumber/chestnut)item(tfc:wood/lumber/hickory)item(tfc:wood/lumber/maple)item(tfc:wood/lumber/oak)item(tfc:wood/lumber/rosewood)item(tfc:wood/lumber/sycamore)item(afc:wood/lumber/baobab)item(afc:wood/lumber/eucalyptus)item(afc:wood/lumber/mahogany)item(afc:wood/lumber/hevea)item(afc:wood/lumber/teak)item(afc:wood/lumber/ipe))"
-						}
-					}
-					title: "{quests.tfg_tips.sloop_under_construction_materials.task}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(afc:wood/lumber/ironwood)item(tfc:wood/lumber/acacia)item(tfc:wood/lumber/ash)item(tfc:wood/lumber/aspen)item(tfc:wood/lumber/birch)item(tfc:wood/lumber/blackwood)item(tfc:wood/lumber/chestnut)item(tfc:wood/lumber/hickory)item(tfc:wood/lumber/maple)item(tfc:wood/lumber/oak)item(tfc:wood/lumber/rosewood)item(tfc:wood/lumber/sycamore)item(afc:wood/lumber/baobab)item(afc:wood/lumber/eucalyptus)item(afc:wood/lumber/mahogany)item(afc:wood/lumber/hevea)item(afc:wood/lumber/teak)item(afc:wood/lumber/ipe))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					count: 34L
 					disable_toast: true
 					id: "3C49002EA84E756E"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:stripped_hardwood)"
-						}
-					}
-					title: "{quests.tasktype.item.any} #tfg:stripped_hardwood"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:stripped_hardwood)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.sloop_under_construction_materials.title}"
 			x: 9.5d
 			y: -36.0d
 		}
 	]
-	subtitle: [
-		"{quests.metal_age.subtitle}"
-	]
-	title: "{quests.metal_age}"
 }

@@ -3,56 +3,35 @@
 	default_quest_shape: ""
 	filename: "queststfc_tips"
 	group: "19428C6E7A36D463"
-	icon: "minecraft:apple"
 	id: "5D74D1A68158F29E"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"427814F6E9386772"
-			]
-			description: [
-				"{quests.tfg_tips.beginning.desc}"
-			]
+			dependencies: ["427814F6E9386772"]
 			disable_toast: true
-			icon: "minecraft:apple"
 			id: "173F6FA60A5B280B"
 			shape: "gear"
 			size: 4.0d
-			subtitle: "{quests.tfg_tips.beginning.subtitle}"
 			tasks: [{
 				dimension: "minecraft:overworld"
-				icon: "gtceu:overworld_marker"
 				id: "311C92269A4614B2"
-				title: "{quests.stone_age.temperature.task}"
 				type: "dimension"
 			}]
-			title: "{quests.tfg_tips.beginning.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"173F6FA60A5B280B"
-			]
-			description: [
-				"{quests.tfg_tips.firmalife.desc}"
-			]
+			dependencies: ["173F6FA60A5B280B"]
 			disable_toast: true
-			icon: "firmalife:cheddar_wheel"
 			id: "2EFB241490502DB3"
 			shape: "octagon"
 			size: 2.0d
-			subtitle: "{quests.tfg_tips.firmalife.subtitle}"
 			tasks: [{
 				dimension: "minecraft:overworld"
-				icon: "gtceu:overworld_marker"
 				id: "1E9496836B0F9820"
-				title: "{quests.stone_age.temperature.task}"
 				type: "dimension"
 			}]
-			title: "{quests.tfg_tips.firmalife.title}"
 			x: 0.0d
 			y: -6.0d
 		}
@@ -62,162 +41,111 @@
 				"648BCF486E16CCB2"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.tfg_tips.refrigerator.desc}"
-			]
 			id: "58EC77A796979E68"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{quests.tfg_tips.refrigerator.subtitle}"
 			tasks: [{
 				id: "2D43E8E907B39B46"
-				type: "checkmark"
 				optional_task: true
+				type: "checkmark"
 			}]
-			title: "{quests.tfg_tips.refrigerator.title}"
 			x: 5.5d
 			y: -21.0d
 		}
 		{
-			dependencies: [
-				"2EFB241490502DB3"
-			]
-			description: [
-				"{quests.tfg_tips.beekeeping.desc}"
-			]
+			dependencies: ["2EFB241490502DB3"]
 			guide_page: "tfc:field_guide tfc:firmalife/beekeeping"
-			icon: "firmalife:beeswax"
 			id: "1071B804483BB882"
 			shape: "circle"
-			subtitle: "{quests.tfg_tips.beekeeping.subtitle}"
 			tasks: [{
 				id: "07A6195AEE51DAB7"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.tfg_tips.beekeeping.title}"
 			x: -2.5d
 			y: -7.5d
 		}
 		{
-			dependencies: [
-				"76E0058A4DDF3CFB"
-			]
-			description: [
-				"{quests.tfg_tips.not_the_bees.desc}"
-			]
+			dependencies: ["76E0058A4DDF3CFB"]
 			id: "0FB14699D7BE5D4B"
-			subtitle: "{quests.tfg_tips.not_the_bees.subtitle}"
 			tasks: [
 				{
 					id: "756022CC6299F7FF"
-					item: "firmalife:beekeeper_helmet"
+					item: { count: 1, id: "firmalife:beekeeper_helmet" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "04B5BC36919808BD"
-					item: "firmalife:beekeeper_chestplate"
+					item: { count: 1, id: "firmalife:beekeeper_chestplate" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "41C42A79BDA088E6"
-					item: "firmalife:beekeeper_leggings"
+					item: { count: 1, id: "firmalife:beekeeper_leggings" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "3E697285D61F3A4E"
-					item: "firmalife:beekeeper_boots"
+					item: { count: 1, id: "firmalife:beekeeper_boots" }
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "0DC8B6B5E673741D"
-					title: "{quests.tfg_tips.not_the_bees.task}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.tfg_tips.not_the_bees.title}"
 			x: -2.5d
 			y: -10.5d
 		}
 		{
-			dependencies: [
-				"1071B804483BB882"
-			]
-			description: [
-				"{quests.tfg_tips.beehive.desc}"
-			]
+			dependencies: ["1071B804483BB882"]
 			id: "76E0058A4DDF3CFB"
-			subtitle: "{quests.tfg_tips.beehive.subtitle}"
 			tasks: [
 				{
 					id: "5161EABBBECF1182"
-					item: "firmalife:beehive"
+					item: { count: 1, id: "firmalife:beehive" }
 					type: "item"
 				}
 				{
 					id: "259DE66F0EE55F52"
-					item: "firmalife:beehive_frame"
+					item: { count: 1, id: "firmalife:beehive_frame" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.beehive.title}"
 			x: -2.5d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"0FB14699D7BE5D4B"
-			]
+			dependencies: ["0FB14699D7BE5D4B"]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.beeswax.desc}"
-			]
 			id: "79FA776C414AE8E5"
-			subtitle: "{quests.tfg_tips.beeswax.subtitle}"
 			tasks: [
 				{
 					id: "2D676DFCC6FCCB62"
-					item: "firmalife:beeswax"
+					item: { count: 1, id: "firmalife:beeswax" }
 					type: "item"
 				}
 				{
 					id: "267E8BF6800B17B2"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:knives)"
-						}
-					}
-					title: "{quests.tasktype.item.any} #tfc:knives"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:knives)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.beeswax.title}"
 			x: -1.0d
 			y: -13.5d
 		}
 		{
-			dependencies: [
-				"0FB14699D7BE5D4B"
-			]
+			dependencies: ["0FB14699D7BE5D4B"]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.honey.desc}"
-			]
 			id: "7A2C933C2B1A4D59"
-			subtitle: "{quests.tfg_tips.honey.subtitle}"
 			tasks: [{
 				id: "39CBDB69F1DF8606"
-				item: "firmalife:jar/honey"
+				item: { count: 1, id: "firmalife:jar/honey" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.honey.title}"
 			x: -3.0d
 			y: -12.0d
 		}
@@ -227,221 +155,137 @@
 				"13F7066858E923FF"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.cellar.desc}"
-			]
 			guide_page: "tfc:field_guide tfc:firmalife/cellar"
 			id: "3D1FF501DE2E56FE"
 			size: 1.5d
-			subtitle: "{quests.tfg_tips.cellar.subtitle}"
 			tasks: [{
 				count: 96L
 				id: "26EB7B88B4A87AF8"
-				item: {
-					id: "firmalife:sealed_bricks"
-					count: 96
-				}
+				item: { count: 1, id: "firmalife:sealed_bricks" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.cellar.title}"
 			x: 1.5d
 			y: -18.0d
 		}
 		{
-			dependencies: [
-				"3D1FF501DE2E56FE"
-			]
-			description: [
-				"{quests.tfg_tips.cellar_blocks.desc}"
-			]
+			dependencies: ["3D1FF501DE2E56FE"]
 			guide_page: "tfc:field_guide tfc:firmalife/food_shelves"
 			id: "32CD6D2EADA0DCA3"
-			subtitle: "{quests.tfg_tips.cellar_blocks.subtitle}"
 			tasks: [{
 				id: "4B04DDFFB51B4CCB"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item_tag(firmalife:hangers)item_tag(firmalife:food_shelves))"
-					}
-				}
-				title: "{quests.tfg_tips.cellar_blocks.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(firmalife:hangers)item_tag(firmalife:food_shelves))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.cellar_blocks.title}"
 			x: 0.0d
 			y: -18.0d
 		}
 		{
-			dependencies: [
-				"2EFB241490502DB3"
-			]
-			description: [
-				"{quests.tfg_tips.oven.desc}"
-			]
+			dependencies: ["2EFB241490502DB3"]
 			guide_page: "tfc:field_guide tfc:firmalife/ovens"
 			id: "029264BCA5477837"
-			subtitle: "{quests.tfg_tips.oven.subtitle}"
 			tasks: [
 				{
 					id: "75F93951AF9C9511"
-					item: "firmalife:clay_oven_bottom"
+					item: { count: 1, id: "firmalife:clay_oven_bottom" }
 					type: "item"
 				}
 				{
 					id: "76D1D88B1FD756BE"
-					item: "firmalife:clay_oven_top"
+					item: { count: 1, id: "firmalife:clay_oven_top" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "7A0A10B081E6A64E"
-					item: "firmalife:clay_oven_chimney"
+					item: { count: 1, id: "firmalife:clay_oven_chimney" }
 					type: "item"
 				}
 				{
-					icon: "tfchotornot:tongs/wood"
 					id: "45EFF5E3C4FB5D77"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfchotornot:insulating)"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfchotornot:insulating)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.tasktype.item.any} #tfchotornot:insulating"
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.oven.title}"
 			x: -3.5d
 			y: -5.0d
 		}
 		{
-			dependencies: [
-				"029264BCA5477837"
-			]
-			description: [
-				"{quests.tfg_tips.oven_appliances.desc}"
-			]
+			dependencies: ["029264BCA5477837"]
 			guide_page: "tfc:field_guide tfc:firmalife/oven_appliances"
 			id: "73D5ED4099F99A47"
-			subtitle: "{quests.tfg_tips.oven_appliances.subtitle}"
 			tasks: [
 				{
 					id: "35CC00217394E9EE"
-					item: "tfc:wrought_iron_grill"
+					item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:wrought_iron_grill" }
 					type: "item"
 				}
 				{
 					id: "4EE632C40C992968"
-					item: "firmalife:vat"
+					item: { count: 1, id: "firmalife:vat" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.oven_appliances.title}"
 			x: -5.0d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"029264BCA5477837"
-			]
-			description: [
-				"{quests.tfg_tips.oven_utils.desc}"
-			]
+			dependencies: ["029264BCA5477837"]
 			id: "448DFEE1BD594E2B"
-			subtitle: "{quests.tfg_tips.oven_utils.subtitle}"
 			tasks: [
 				{
 					id: "0C1D75A901694646"
-					item: "firmalife:ashtray"
+					item: { count: 1, id: "firmalife:ashtray" }
 					type: "item"
 				}
 				{
 					id: "6BAAE6B79116F29E"
-					item: "firmalife:brick_oven_hopper"
+					item: { count: 1, id: "firmalife:brick_oven_hopper" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.oven_utils.title}"
 			x: -3.5d
 			y: -3.5d
 		}
 		{
-			dependencies: [
-				"029264BCA5477837"
-			]
-			description: [
-				"{quests.tfg_tips.oven_finish.desc}"
-			]
+			dependencies: ["029264BCA5477837"]
 			id: "5757F325D6473B48"
-			subtitle: "{quests.tfg_tips.oven_finish.subtitle}"
 			tasks: [{
 				id: "685910B327DDE29C"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(firmalife:rustic_finish)item(firmalife:tile_finish)item(firmalife:stone_finish))"
-					}
-				}
-				title: "{quests.tfg_tips.oven_finish.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:rustic_finish)item(firmalife:tile_finish)item(firmalife:stone_finish))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.oven_finish.title}"
 			x: -5.0d
 			y: -4.5d
 		}
 		{
-			dependencies: [
-				"73D5ED4099F99A47"
-			]
-			description: [
-				"{quests.tfg_tips.jam.desc}"
-			]
+			dependencies: ["73D5ED4099F99A47"]
 			guide_page: "tfc:field_guide tfc:mechanics/jarring"
 			id: "5D373432F0C22C93"
-			subtitle: "{quests.tfg_tips.jam.subtitle}"
 			tasks: [
 				{
 					id: "38C2047CE7F89E53"
-					item: "tfc:empty_jar_with_lid"
+					item: { count: 1, id: "tfc:empty_jar_with_lid" }
 					type: "item"
 				}
 				{
 					id: "1F980EF8736C7AEB"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/sealed_preserves)"
-						}
-					}
-					title: "{quests.tasktype.item.any} #tfc:foods/sealed_preserves"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/sealed_preserves)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.jam.title}"
 			x: -6.5d
 			y: -6.0d
 		}
 		{
-			dependencies: [
-				"2EFB241490502DB3"
-			]
-			description: [
-				"{quests.tfg_tips.preservation.desc}"
-			]
+			dependencies: ["2EFB241490502DB3"]
 			guide_page: "tfc:field_guide tfc:mechanics/decay"
-			icon: "minecraft:clock"
 			id: "4047EE998BC4CD03"
 			shape: "circle"
-			subtitle: "{quests.tfg_tips.preservation.subtitle}"
 			tasks: [{
 				id: "29CDDE027CC8B84A"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.tfg_tips.preservation.title}"
 			x: 5.0d
 			y: -6.0d
 		}
@@ -453,46 +297,25 @@
 				"6FF80B0E333D2F14"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.passive_preservation.desc}"
-			]
 			disable_toast: true
-			icon: "tfc:ceramic/vessel"
 			id: "13F7066858E923FF"
-			subtitle: "{quests.tfg_tips.passive_preservation.subtitle}"
 			tasks: [{
 				dimension: "minecraft:overworld"
 				disable_toast: true
-				icon: "gtceu:overworld_marker"
 				id: "5BAF5F5343C3E42A"
-				title: "{quests.stone_age.temperature.task}"
 				type: "dimension"
 			}]
-			title: "{quests.tfg_tips.passive_preservation.title}"
 			x: 5.5d
 			y: -17.0d
 		}
 		{
-			dependencies: [
-				"4047EE998BC4CD03"
-			]
-			description: [
-				"{quests.tfg_tips.get_milk.desc}"
-			]
-			icon: "minecraft:milk_bucket"
+			dependencies: ["4047EE998BC4CD03"]
 			id: "3C7F170E065B60E1"
-			subtitle: "{quests.tfg_tips.get_milk.subtitle}"
 			tasks: [
 				{
 					id: "5ADFB5FC06EAED6C"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(minecraft:milk_bucket)item(firmalife:bucket/yak_milk)item(firmalife:bucket/goat_milk))"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "or(item(minecraft:milk_bucket)item(firmalife:bucket/yak_milk)item(firmalife:bucket/goat_milk))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.tfg_tips.get_milk.task}"
 					type: "item"
 				}
 				{
@@ -500,140 +323,68 @@
 					type: "checkmark"
 				}
 			]
-			title: "{quests.tfg_tips.get_milk.title}"
 			x: 3.0d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"4047EE998BC4CD03"
-			]
-			description: [
-				"{quests.tfg_tips.get_meat.desc}"
-			]
+			dependencies: ["4047EE998BC4CD03"]
 			id: "52290DFBF39F0D07"
-			subtitle: "{quests.tfg_tips.get_meat.subtitle}"
 			tasks: [{
 				id: "635FC546E0B06CA2"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/raw_meats)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfc:foods/raw_meats"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/raw_meats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.get_meat.title}"
 			x: 4.5d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"4047EE998BC4CD03"
-			]
-			description: [
-				"{quests.tfg_tips.get_fruit.desc}"
-			]
+			dependencies: ["4047EE998BC4CD03"]
 			id: "52D944ADA884EFEF"
-			subtitle: "{quests.tfg_tips.get_fruit.subtitle}"
 			tasks: [{
 				id: "20CFF7661FA20588"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/fruits)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfc:foods/fruits"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/fruits)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.get_fruit.title}"
 			x: 7.5d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"4047EE998BC4CD03"
-			]
-			description: [
-				"{quests.tfg_tips.get_grain.desc}"
-			]
+			dependencies: ["4047EE998BC4CD03"]
 			id: "45102650E3D790B8"
-			subtitle: "{quests.tfg_tips.get_grain.subtitle}"
 			tasks: [{
 				id: "604194B255AE269D"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "or(item(tfc:food/wheat)item(tfc:food/maize)item(tfc:food/oat)item(tfc:food/rye)item(tfc:food/rice))"
-					}
-				}
-				title: "{quests.tfg_tips.get_grain.task}"
+				item: { components: { "ftbfiltersystem:filter": "or(item(tfc:food/wheat)item(tfc:food/maize)item(tfc:food/oat)item(tfc:food/rye)item(tfc:food/rice))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.get_grain.title}"
 			x: 9.0d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"4047EE998BC4CD03"
-			]
-			description: [
-				"{quests.tfg_tips.get_veggie.desc}"
-			]
+			dependencies: ["4047EE998BC4CD03"]
 			id: "44A04ABBB95E3723"
-			subtitle: "{quests.tfg_tips.get_veggie.subtitle}"
 			tasks: [{
 				id: "056CB65D51A7F92A"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/vegetables)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfc:foods/vegetables"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/vegetables)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.get_veggie.title}"
 			x: 6.0d
 			y: -9.0d
 		}
 		{
-			dependencies: [
-				"45102650E3D790B8"
-			]
-			description: [
-				"{quests.tfg_tips.process_grain.desc}"
-			]
+			dependencies: ["45102650E3D790B8"]
 			id: "79ADAE8CF4A2C1E3"
-			subtitle: "{quests.tfg_tips.process_grain.subtitle}"
 			tasks: [
 				{
 					id: "2360E79C82AA252F"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/grains)"
-						}
-					}
-					title: "{quests.tasktype.item.any} #tfc:foods/grains"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:foods/grains)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "77E4A22C67BF4563"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:knives)"
-						}
-					}
-					title: "{quests.tasktype.item.any} #tfc:knives"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:knives)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.process_grain.title}"
 			x: 9.0d
 			y: -15.0d
 		}
@@ -644,24 +395,12 @@
 				"52D944ADA884EFEF"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.brine_something.desc}"
-			]
-			icon: "tfc:bucket/brine"
 			id: "71393B553550EA42"
-			subtitle: "{quests.tfg_tips.brine_something.subtitle}"
 			tasks: [{
 				id: "65EF5F43A6673549"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "only_one(item(tfc:bucket/brine))"
-					}
-				}
-				title: "{quests.tfg_tips.brine_something.task.2}"
+				item: { count: 1, id: "tfc:bucket/brine" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.brine_something.title}"
 			x: 6.5d
 			y: -11.5d
 		}
@@ -672,84 +411,42 @@
 				"1FC019B45383695E"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.pickle_something.desc}"
-			]
-			icon: "tfc:bucket/vinegar"
 			id: "060C84862C9BB9CE"
-			subtitle: "{quests.tfg_tips.pickle_something.subtitle}"
 			tasks: [{
-				icon: "tfc:bucket/vinegar"
 				id: "20462C26C18B9270"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "only_one(item(tfc:bucket/vinegar))"
-					}
-				}
-				title: "{quests.tfg_tips.pickle_something.task.1}"
+				item: { count: 1, id: "tfc:bucket/vinegar" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.pickle_something.title}"
 			x: 7.0d
 			y: -15.0d
 		}
 		{
-			dependencies: [
-				"52D944ADA884EFEF"
-			]
-			description: [
-				"{quests.tfg_tips.dry_fruit.desc}"
-			]
+			dependencies: ["52D944ADA884EFEF"]
 			guide_page: "tfc:field_guide tfc:firmalife/drying"
-			icon: "firmalife:drying_mat"
 			id: "4417A395801DC4E5"
-			subtitle: "{quests.tfg_tips.dry_fruit.subtitle}"
 			tasks: [
 				{
-					icon: "tfc:food/green_apple"
 					id: "651E953212E1B7CA"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "and(custom(HasPreservation/firmalife:dried)item_tag(tfc:foods/fruits))"
-						}
-					}
-					title: "{quests.tfg_tips.dry_fruit.task.1}"
+					item: { components: { "ftbfiltersystem:filter": "and(custom(HasPreservation/firmalife:dried)item_tag(tfc:foods/fruits))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "4DAF2BDB0437D884"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(firmalife:solar_drier)item(firmalife:drying_mat))"
-						}
-					}
-					title: "{quests.tfg_tips.dry_fruit.task.2}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(firmalife:solar_drier)item(firmalife:drying_mat))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.dry_fruit.title}"
 			x: 8.0d
 			y: -11.5d
 		}
 		{
-			dependencies: [
-				"52290DFBF39F0D07"
-			]
-			description: [
-				"{quests.tfg_tips.salt_meat.desc}"
-			]
-			icon: "tfc:powder/salt"
+			dependencies: ["52290DFBF39F0D07"]
 			id: "01CB939598271EC4"
-			subtitle: "{quests.tfg_tips.salt_meat.subtitle}"
 			tasks: [{
 				id: "6BABF8D1E11D684A"
-				item: "tfc:powder/salt"
+				item: { count: 1, id: "tfc:powder/salt" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.salt_meat.title}"
 			x: 3.5d
 			y: -11.5d
 		}
@@ -759,19 +456,13 @@
 				"71393B553550EA42"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.smoke_meat.desc}"
-			]
 			guide_page: "tfc:field_guide tfc:firmalife/smoking"
-			icon: "tfc:wool_yarn"
 			id: "1FC019B45383695E"
-			subtitle: "{quests.tfg_tips.smoke_meat.subtitle}"
 			tasks: [{
 				id: "7866304B9404500F"
-				item: "tfc:wool_yarn"
+				item: { count: 1, id: "tfc:wool_yarn" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.smoke_meat.title}"
 			x: 5.0d
 			y: -11.5d
 		}
@@ -781,57 +472,31 @@
 				"060C84862C9BB9CE"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.cook_meat.desc}"
-			]
-			icon: "firmalife:brick_oven_top"
 			id: "5335969963D0A6CC"
-			subtitle: "{quests.tfg_tips.cook_meat.subtitle}"
 			tasks: [
 				{
 					id: "0A830C4DF6E785F1"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfc:wrought_iron_grill)item(firmalife:brick_oven_top))"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfc:wrought_iron_grill)item(firmalife:brick_oven_top))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.tfg_tips.cook_meat.task.2}"
 					type: "item"
 				}
 				{
 					id: "3277299EE8419365"
-					title: "{quests.tasktype.checkmark}"
 					type: "checkmark"
 				}
 			]
-			title: "{quests.tfg_tips.cook_meat.title}"
 			x: 5.0d
 			y: -15.0d
 		}
 		{
-			dependencies: [
-				"3C7F170E065B60E1"
-			]
-			description: [
-				"{quests.tfg_tips.create_cheese.desc}"
-			]
+			dependencies: ["3C7F170E065B60E1"]
 			guide_page: "tfc:field_guide tfc:firmalife/cheese"
 			id: "0FCB88A64D3FBF0F"
-			subtitle: "{quests.tfg_tips.create_cheese.subtitle}"
 			tasks: [{
 				id: "61CF4D07A6E8B1A0"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(firmalife:cheese_wheels)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #firmalife:cheese_wheels"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(firmalife:cheese_wheels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.create_cheese.title}"
 			x: 2.0d
 			y: -11.5d
 		}
@@ -841,229 +506,138 @@
 				"3D1FF501DE2E56FE"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{quests.tfg_tips.cheese_aging.desc}"
-			]
 			id: "28D7447C7304956A"
-			subtitle: "{quests.tfg_tips.cheese_aging.subtitle}"
 			tasks: [{
 				id: "4251CA1CC4A001AD"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.tfg_tips.cheese_aging.title}"
 			x: 1.5d
 			y: -15.0d
 		}
 		{
-			dependencies: [
-				"0FCB88A64D3FBF0F"
-			]
-			description: [
-				"{quests.tfg_tips.smoke_cheese.desc}"
-			]
+			dependencies: ["0FCB88A64D3FBF0F"]
 			id: "6FF80B0E333D2F14"
-			subtitle: "{quests.tfg_tips.smoke_cheese.subtitle}"
 			tasks: [{
 				id: "5C8945FC3E451935"
-				item: "tfc:wool_yarn"
+				item: { count: 1, id: "tfc:wool_yarn" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.smoke_cheese.title}"
 			x: 3.0d
 			y: -15.0d
 		}
 		{
-			dependencies: [
-				"2EFB241490502DB3"
-			]
-			description: [
-				"{quests.tfg_tips.greenhouse.desc}"
-				"\\n"
-				"{image:tfg:textures/quests/firmalife_greenhouse.png width:250 height:150 align:center}"
-			]
+			dependencies: ["2EFB241490502DB3"]
 			guide_page: "tfc:field_guide tfc:firmalife/greenhouse"
-			icon: "firmalife:large_planter"
 			id: "07FBA022050DA24A"
 			shape: "circle"
-			subtitle: "{quests.tfg_tips.greenhouse.subtitle}"
 			tasks: [{
 				id: "63D7E5FDBE2B66D5"
-				title: "{quests.tasktype.checkmark}"
 				type: "checkmark"
 			}]
-			title: "{quests.tfg_tips.greenhouse.title}"
 			x: 0.0d
 			y: -8.5d
 		}
 		{
-			dependencies: [
-				"79FA776C414AE8E5"
-			]
-			description: [
-				"{quests.tfg_tips.candles.desc}"
-			]
+			dependencies: ["79FA776C414AE8E5"]
 			guide_page: "tfc:field_guide tfc:mechanics/lighting"
 			id: "368E3C94EEDC11BB"
-			subtitle: "{quests.tfg_tips.candles.subtitle}"
 			tasks: [{
 				id: "50F55E0F2074E277"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:candles)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfc:candles"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:candles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.candles.title}"
 			x: -2.5d
 			y: -14.5d
 		}
 		{
-			dependencies: [
-				"13F7066858E923FF"
-			]
-			description: [
-				"{quests.tfg_tips.vessel_preservation.desc}"
-			]
+			dependencies: ["13F7066858E923FF"]
 			id: "353BE5CFC422F99D"
-			subtitle: "{quests.tfg_tips.vessel_preservation.subtitle}"
 			tasks: [{
 				id: "3006DD72C64564C7"
-				item: {
-					id: "ftbfiltersystem:smart_filter"
-					components: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:fired_large_vessels)"
-					}
-				}
-				title: "{quests.tasktype.item.any} #tfc:fired_large_vessels"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:fired_large_vessels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.vessel_preservation.title}"
 			x: 9.0d
 			y: -18.0d
 		}
 		{
-			dependencies: [
-				"1FC019B45383695E"
-			]
-			description: [
-				"{quests.tfg_tips.bacon.desc}"
-			]
-			icon: "firmalife:food/bacon"
+			dependencies: ["1FC019B45383695E"]
 			id: "27FD6D86233B3C8D"
 			shape: "heart"
-			subtitle: "{quests.tfg_tips.bacon.subtitle}"
 			tasks: [
 				{
-					icon: "tfc:food/pork"
 					id: "450B578B4B128D69"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "custom(HasPreservation/firmalife:smoked)item(tfc:food/pork)"
-						}
-					}
-					title: "{quests.tfg_tips.bacon.task}"
+					item: { components: { "ftbfiltersystem:filter": "custom(HasPreservation/firmalife:smoked)item(tfc:food/pork)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "7B835DA2FEF500F1"
-					item: "tfc:powder/salt"
+					item: { count: 1, id: "tfc:powder/salt" }
 					type: "item"
 				}
 				{
 					id: "267439967946EA29"
-					item: "firmalife:food/bacon"
+					item: { components: { "tfc:food": { creation_date: 7200L }, "tfc:heat": { } }, count: 1, id: "firmalife:food/bacon" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.bacon.title}"
 			x: 3.5d
 			y: -13.0d
 		}
 		{
-			dependencies: [
-				"13F7066858E923FF"
-			]
-			description: [
-				"{quests.tfg_tips.lunchbox.desc}"
-			]
+			dependencies: ["13F7066858E923FF"]
 			id: "6C18E8F79A841620"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{quests.tfg_tips.lunchbox.subtitle}"
 			tasks: [{
 				disable_toast: true
 				id: "56EF08B517ECA2B2"
-				item: "gtceu:fluid_cell"
-				match_nbt: false
+				item: { count: 1, id: "gtceu:fluid_cell" }
 				optional_task: true
-				title: "{quests.tfg_tips.lunchbox.task.3}"
 				type: "item"
-				weak_nbt_match: true
 			}]
-			title: "{quests.tfg_tips.lunchbox.title}"
 			x: 8.0d
 			y: -20.0d
 		}
 		{
-			dependencies: [
-				"13F7066858E923FF"
-			]
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.tfg_tips.tools_tips.cryodesiccation.desc}"
-			]
+			dependencies: ["13F7066858E923FF"]
 			id: "10F82C3E9AE13BE3"
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{quests.tfg_tips.tools_tips.cryodesiccation.subtitle}"
 			tasks: [
 				{
 					id: "0D3A0F0019FB98FC"
-					type: "checkmark"
 					optional_task: true
+					type: "checkmark"
 				}
 				{
 					id: "41436C2AE5AB2856"
-					item: "tfg:foil_pack"
+					item: { count: 1, id: "tfg:foil_pack" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.tools_tips.cryodesiccation.title}"
 			x: 3.0d
 			y: -20.0d
 		}
 		{
-			dependencies: [
-				"07FBA022050DA24A"
-			]
-			description: [
-				"{quests.tfg_tips.greenhouse_automation.desc}"
-			]
+			dependencies: ["07FBA022050DA24A"]
 			guide_page: "tfc:field_guide tfc:firmalife/planters"
 			id: "30DD0DDF86C96926"
 			optional: true
 			shape: "gear"
 			size: 2.0d
-			subtitle: "{quests.tfg_tips.greenhouse_automation.subtitle}"
 			tasks: [
 				{
 					id: "7C98C30FA74909A5"
-					item: "firmalife:picker"
+					item: { count: 1, id: "firmalife:picker" }
 					type: "item"
 				}
 				{
 					id: "169EDE2968D7773A"
-					item: "firmalife:sweeper"
+					item: { count: 1, id: "firmalife:sweeper" }
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.greenhouse_automation.title}"
 			x: 0.0d
 			y: -10.5d
 		}
@@ -1073,14 +647,8 @@
 				"1F41C35890E2C44F"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"[Ф2: кастомные материалы TFG появятся в Фазе 2]"
-				""
-				"{quests.tfg_tips.food_automation.desc}"
-			]
 			id: "46111F4D970EE3C5"
 			optional: true
-			subtitle: "{quests.tfg_tips.food_automation.subtitle}"
 			tasks: [
 				{
 					id: "770BC20A8062A6BD"
@@ -1094,7 +662,7 @@
 				}
 				{
 					id: "150B81D83DFFB9A1"
-					item: "gtceu:lv_robot_arm"
+					item: { count: 1, id: "gtceu:lv_robot_arm" }
 					optional_task: true
 					type: "item"
 				}
@@ -1103,70 +671,39 @@
 					type: "checkmark"
 				}
 			]
-			title: "{quests.tfg_tips.food_automation.title}"
 			x: 0.0d
 			y: -12.0d
 		}
 		{
-			dependencies: [
-				"2EFB241490502DB3"
-			]
-			description: [
-				"{quests.tfg_tips.composter.desc}"
-			]
+			dependencies: ["2EFB241490502DB3"]
 			guide_page: "tfc:field_guide tfc:mechanics/composter"
 			id: "264D138DFFE13BD0"
-			subtitle: "{quests.tfg_tips.composter.subtitle}"
 			tasks: [{
 				id: "2EE61FD71FE330D3"
-				item: "tfc:composter"
+				item: { count: 1, id: "tfc:composter" }
 				type: "item"
 			}]
-			title: "{quests.tfg_tips.composter.title}"
 			x: 2.0d
 			y: -4.0d
 		}
 		{
-			dependencies: [
-				"264D138DFFE13BD0"
-			]
-			description: [
-				"{quests.tfg_tips.universal_compost.desc}"
-			]
+			dependencies: ["264D138DFFE13BD0"]
 			id: "13E4AE4F46A1A1A0"
-			subtitle: "{quests.tfg_tips.universal_compost.subtitle}"
 			tasks: [
 				{
 					id: "6F3BD81EAD7CC109"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfg:universal_compost_browns)item(tfg:universal_compost_greens))"
-						}
-					}
-					title: "{quests.tfg_tips.universal_compost.task.1}"
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfg:universal_compost_browns)item(tfg:universal_compost_greens))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 				{
 					id: "787E7A402B3162B5"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						components: {
-							"ftbfiltersystem:filter": "or(item(tfg:universal_compost_browns_bag)item(tfg:universal_compost_greens_bag))"
-						}
-					}
+					item: { components: { "ftbfiltersystem:filter": "or(item(tfg:universal_compost_browns_bag)item(tfg:universal_compost_greens_bag))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					optional_task: true
-					title: "{quests.tfg_tips.universal_compost.task.2}"
 					type: "item"
 				}
 			]
-			title: "{quests.tfg_tips.universal_compost.title}"
 			x: 4.0d
 			y: -4.0d
 		}
 	]
-	subtitle: [
-		"{quests.tfg_tips.subtitle}"
-	]
-	title: "{quests.tfg_tips}"
 }
