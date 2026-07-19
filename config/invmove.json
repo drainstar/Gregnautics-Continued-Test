@@ -1,0 +1,22 @@
+{
+  "general": {
+    "enable": false,
+    "debugDisplay": false
+  },
+  "movement": {
+    "enable": false,
+    "jump": true,
+    "sneak": "Maintain",
+    "sneak_disallowed": "Maintain",
+    "sneak_flying": "Pressed",
+    "dismount": false,
+    "textFieldDisables": true,
+    "unrecognizedScreenDefault": true
+  },
+  "background": {
+    "enable": true,
+    "hideOnPause": "Show",
+    "unrecognizedScreenDefault": true
+  },
+  "allowedKeysOverrides": {}
+}
