@@ -148,7 +148,7 @@ key_key.jei.focusSearch:key.keyboard.f:CONTROL
 key_key.jei.previousPage:key.keyboard.unknown
 key_key.jei.nextPage:key.keyboard.unknown
 key_key.jei.toggleBookmarkOverlay:key.keyboard.unknown
-key_key.jei.bookmark:key.keyboard.a
+key_key.jei.bookmark:key.keyboard.a:ALT
 key_key.jei.showRecipe:key.keyboard.r
 key_key.jei.showRecipe2:key.mouse.left
 key_key.jei.showUses:key.keyboard.u
